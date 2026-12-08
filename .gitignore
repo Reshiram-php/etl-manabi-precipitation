@@ -46,6 +46,9 @@ data/
 !/reports/task_13j_audit/
 !/reports/task_13j_baselines/
 !/reports/task_13j_comparison/
+!/reports/task_13j_calibration/
+/reports/task_13j_calibration/*.npz
+!/reports/task_13j_pretest_freeze/
 
 # Internal housekeeping, local-only reference audits & intermediate pilots
 reports/cleanup_audit/
