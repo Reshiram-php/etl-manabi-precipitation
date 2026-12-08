@@ -1,0 +1,79 @@
+{
+  "status": "CONFLICT",
+  "source_sections": [
+    "docs/dataset_design.md section 7.2",
+    "docs/data_pipeline.md section 12.3"
+  ],
+  "nominal_target_cells": 158,
+  "eligible_target_cells": 157,
+  "excluded_cells": [
+    "T13C08"
+  ],
+  "schemes": {
+    "4_blocks": {
+      "documented_holdout_cells_range": [
+        39,
+        40
+      ],
+      "actual_candidate_cell_counts": [
+        44,
+        38,
+        39,
+        36
+      ],
+      "actual_min": 36,
+      "actual_max": 44,
+      "matches_documented_holdout_range": false,
+      "documented_training_cells_after_3_buffer_range": [
+        63,
+        89
+      ],
+      "actual_candidate_training_cells_after_3_buffer": [
+        84,
+        63,
+        71,
+        91
+      ],
+      "actual_training_min": 63,
+      "actual_training_max": 91,
+      "matches_documented_training_range": false,
+      "note": "The planning tables are geometry-only and are not reproducible from the current 157 eligible cells; the 158-cell nominal record also cannot reproduce the documented holdout ranges."
+    },
+    "5_blocks": {
+      "documented_holdout_cells_range": [
+        31,
+        32
+      ],
+      "actual_candidate_cell_counts": [
+        34,
+        30,
+        27,
+        30,
+        36
+      ],
+      "actual_min": 27,
+      "actual_max": 36,
+      "matches_documented_holdout_range": false,
+      "documented_training_cells_after_3_buffer_range": [
+        64,
+        95
+      ],
+      "actual_candidate_training_cells_after_3_buffer": [
+        93,
+        78,
+        72,
+        80,
+        91
+      ],
+      "actual_training_min": 72,
+      "actual_training_max": 93,
+      "matches_documented_training_range": true,
+      "note": "The planning tables are geometry-only and are not reproducible from the current 157 eligible cells; the 158-cell nominal record also cannot reproduce the documented holdout ranges."
+    }
+  },
+  "notes": [
+    "The documentation was written before eligibility and describes the 158-cell nominal geometry.",
+    "All 157 eligible cells are contiguous by storage row except for the excluded cell; no contiguous row partition can change the candidate holdout counts enough to meet the documented ranges.",
+    "The documented 3-cell buffer is a data rule, but direct 7x7 patch overlap persists at Chebyshev center distance 4-6."
+  ]
+}

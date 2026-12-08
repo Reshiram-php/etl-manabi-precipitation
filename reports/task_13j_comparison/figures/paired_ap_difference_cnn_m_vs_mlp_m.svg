@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320">
+<style>
+  text { font-family: "Segoe UI", Arial, Helvetica, sans-serif; fill: #1f2937; }
+  .title { font-size: 15px; font-weight: 700; }
+  .subtitle { font-size: 11.5px; fill: #4b5563; }
+  .axis { font-size: 11px; fill: #374151; }
+  .label-p { font-size: 12px; font-weight: 700; fill: #111827; }
+  .label-s { font-size: 11.5px; fill: #374151; }
+  .val { font-size: 10.5px; fill: #1f2937; }
+  .note { font-size: 10px; fill: #4b5563; }
+</style>
+<rect width="820" height="320" fill="#ffffff"/>
+<text x="410.0" y="26" text-anchor="middle" class="title">Paired AP Difference: T11-CNN-M minus T11-MLP-M (Validation 2018-2021)</text>
+<text x="410.0" y="45" text-anchor="middle" class="subtitle">Descriptive Moving-Block Temporal Bootstrap (B = 1,000; Common Random Numbers) — Paired Difference CI, NOT Individual Model AP CI</text>
+<rect x="215" y="78" width="550" height="170" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+<line x1="267.4" y1="78" x2="267.4" y2="248" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="267.4" y="71" text-anchor="middle" class="note" fill="#b91c1c">Zero diff (0.000)</text>
+<text x="267.4" y="266" text-anchor="middle" class="axis">+0.000</text>
+<line x1="332.9" y1="78" x2="332.9" y2="248" stroke="#e5e7eb" stroke-width="1"/>
+<text x="332.9" y="266" text-anchor="middle" class="axis">+0.005</text>
+<line x1="398.3" y1="78" x2="398.3" y2="248" stroke="#e5e7eb" stroke-width="1"/>
+<text x="398.3" y="266" text-anchor="middle" class="axis">+0.010</text>
+<line x1="463.8" y1="78" x2="463.8" y2="248" stroke="#e5e7eb" stroke-width="1"/>
+<text x="463.8" y="266" text-anchor="middle" class="axis">+0.015</text>
+<line x1="529.3" y1="78" x2="529.3" y2="248" stroke="#e5e7eb" stroke-width="1"/>
+<text x="529.3" y="266" text-anchor="middle" class="axis">+0.020</text>
+<line x1="594.8" y1="78" x2="594.8" y2="248" stroke="#e5e7eb" stroke-width="1"/>
+<text x="594.8" y="266" text-anchor="middle" class="axis">+0.025</text>
+<line x1="660.2" y1="78" x2="660.2" y2="248" stroke="#e5e7eb" stroke-width="1"/>
+<text x="660.2" y="266" text-anchor="middle" class="axis">+0.030</text>
+<line x1="725.7" y1="78" x2="725.7" y2="248" stroke="#e5e7eb" stroke-width="1"/>
+<text x="725.7" y="266" text-anchor="middle" class="axis">+0.035</text>
+<text x="490.0" y="286" text-anchor="middle" class="axis" font-weight="600">Paired Validation Delta AP (T11-CNN-M - T11-MLP-M)</text>
+<text x="203" y="120.0" text-anchor="end" class="label-p">L = 28 days (Primary)</text>
+<line x1="363.4" y1="116.0" x2="685.9" y2="116.0" stroke="#1d4ed8" stroke-width="4.0" stroke-linecap="round"/>
+<line x1="363.4" y1="109.0" x2="363.4" y2="123.0" stroke="#1d4ed8" stroke-width="2"/>
+<line x1="685.9" y1="109.0" x2="685.9" y2="123.0" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="509.3" cy="116.0" r="5.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>
+<text x="693.9" y="120.0" class="val">[+0.007335, +0.031957]</text>
+<text x="509.3" y="104.0" text-anchor="middle" class="val" font-weight="700">Obs +0.018471 (Boot mean +0.018426)</text>
+<text x="203" y="174.0" text-anchor="end" class="label-s">L = 7 days (Sensitivity)</text>
+<line x1="374.5" y1="170.0" x2="685.9" y2="170.0" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="374.5" y1="163.0" x2="374.5" y2="177.0" stroke="#64748b" stroke-width="2"/>
+<line x1="685.9" y1="163.0" x2="685.9" y2="177.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="509.3" cy="170.0" r="4.2" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+<text x="693.9" y="174.0" class="val">[+0.008177, +0.031959]</text>
+<text x="203" y="220.0" text-anchor="end" class="label-s">L = 56 days (Sensitivity)</text>
+<line x1="362.0" y1="216.0" x2="645.4" y2="216.0" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="362.0" y1="209.0" x2="362.0" y2="223.0" stroke="#64748b" stroke-width="2"/>
+<line x1="645.4" y1="209.0" x2="645.4" y2="223.0" stroke="#64748b" stroke-width="2"/>
+<circle cx="509.3" cy="216.0" r="4.2" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+<text x="653.4" y="220.0" class="val">[+0.007223, +0.028870]</text>
+<text x="215" y="306" class="note">Note: Descriptive temporal block-bootstrap 95% intervals on 2018-2021 validation (N = 228,278). Test set (2022-2025) remains sealed.</text>
+</svg>

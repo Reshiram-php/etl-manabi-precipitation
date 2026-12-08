@@ -1,0 +1,42 @@
+{
+  "status": "BLOCKED_PENDING_APPROVAL",
+  "blockers": [
+    {
+      "id": "D1",
+      "issue": "No approved spatial block assignment artifact or exact latitude boundaries exist.",
+      "recommendation": "Approve the deterministic minimax contiguous-row algorithm and candidate boundaries in block_boundaries.json.",
+      "status": "PENDING_APPROVAL"
+    },
+    {
+      "id": "D2",
+      "issue": "The approved 3-cell buffer does not eliminate direct patch overlap: training cells at Chebyshev distance 4-6 still share at least one input pixel with holdout patches.",
+      "recommendation": "Retain 3-cell as a documented sensitivity, but use a 6-cell exclusion buffer for strict no-direct-overlap primary spatial inference.",
+      "status": "PENDING_APPROVAL"
+    },
+    {
+      "id": "D3",
+      "issue": "Protocol A requires an inner temporal validation split within training years that is not part of the approved partitions.",
+      "recommendation": "Use protocol C as the primary combined space-time protocol; keep A as a secondary pure-spatial diagnostic only after the inner split is authorized.",
+      "status": "PENDING_APPROVAL"
+    },
+    {
+      "id": "D4",
+      "issue": "The existing Task 10D global scalers include all spatial blocks and are not fold-specific.",
+      "recommendation": "In a future authorized implementation, refit MLP and spatial scalers per spatial fold using only training cells/dates outside the holdout block and buffer.",
+      "status": "PENDING_APPROVAL"
+    }
+  ],
+  "recommended_configuration": {
+    "blocks": 4,
+    "sensitivity_blocks": 5,
+    "block_assignment": "minimax contiguous latitude rows over 157 eligible cells",
+    "primary_protocol": "C",
+    "secondary_protocol": "A",
+    "strict_buffer_width_cells": 6,
+    "approved_buffer_width_cells": 3,
+    "fold_specific_scalers_required": true,
+    "threshold_selection": "validation only; test labels never used"
+  },
+  "no_training_performed": true,
+  "no_datasets_created": true
+}

@@ -1,0 +1,10 @@
+scheme,fold_block,buffer_width_cells,overlap_zone_cells,overlap_zone_samples_train,overlap_zone_positive_train,overlap_zone_negative_train,note
+4_blocks,B1,3,28,204344,10219,194125,training target cells at 4-6 cell Chebyshev distance share at least one input pixel with holdout patches
+4_blocks,B2,3,37,270026,13504,256522,training target cells at 4-6 cell Chebyshev distance share at least one input pixel with holdout patches
+4_blocks,B3,3,45,328410,16425,311985,training target cells at 4-6 cell Chebyshev distance share at least one input pixel with holdout patches
+4_blocks,B4,3,27,197046,9854,187192,training target cells at 4-6 cell Chebyshev distance share at least one input pixel with holdout patches
+5_blocks,B1,3,27,197046,9854,187192,training target cells at 4-6 cell Chebyshev distance share at least one input pixel with holdout patches
+5_blocks,B2,3,41,299218,14964,284254,training target cells at 4-6 cell Chebyshev distance share at least one input pixel with holdout patches
+5_blocks,B3,3,44,321112,16059,305053,training target cells at 4-6 cell Chebyshev distance share at least one input pixel with holdout patches
+5_blocks,B4,3,44,321112,16060,305052,training target cells at 4-6 cell Chebyshev distance share at least one input pixel with holdout patches
+5_blocks,B5,3,27,197046,9854,187192,training target cells at 4-6 cell Chebyshev distance share at least one input pixel with holdout patches

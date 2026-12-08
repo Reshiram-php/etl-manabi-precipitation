@@ -1,0 +1,223 @@
+{
+  "task": "10E",
+  "status": "BLOCKED_PENDING_APPROVAL",
+  "design_audit_status": "PASS",
+  "generated_at_utc": "2026-12-06T02:16:51.952799+00:00",
+  "training_performed": false,
+  "models_trained": 0,
+  "downloads_performed": false,
+  "datasets_created": false,
+  "prior_artifacts_modified": false,
+  "input_hashes_verified": true,
+  "prior_manifests_verified": true,
+  "temporal_partitions_unchanged": true,
+  "labels_only_zero_one": true,
+  "eligible_cells": 157,
+  "excluded_cells": [
+    "T13C08"
+  ],
+  "blocks_4": [
+    {
+      "block_id": "B1",
+      "row_min": 3,
+      "row_max": 10,
+      "rows": 8,
+      "cells": 44,
+      "lat_max": 0.35000000000001136,
+      "lat_min": -0.3499999999999915,
+      "nominal_target_cells": 44,
+      "eligible_share": 0.2802547770700637,
+      "block_index": 0
+    },
+    {
+      "block_id": "B2",
+      "row_min": 11,
+      "row_max": 14,
+      "rows": 4,
+      "cells": 38,
+      "lat_max": -0.45,
+      "lat_min": -0.7499999999999971,
+      "nominal_target_cells": 39,
+      "eligible_share": 0.24203821656050956,
+      "block_index": 1
+    },
+    {
+      "block_id": "B3",
+      "row_min": 15,
+      "row_max": 18,
+      "rows": 4,
+      "cells": 39,
+      "lat_max": -0.8499999999999914,
+      "lat_min": -1.1499999999999886,
+      "nominal_target_cells": 39,
+      "eligible_share": 0.2484076433121019,
+      "block_index": 2
+    },
+    {
+      "block_id": "B4",
+      "row_min": 19,
+      "row_max": 25,
+      "rows": 7,
+      "cells": 36,
+      "lat_max": -1.2499999999999971,
+      "lat_min": -1.8499999999999914,
+      "nominal_target_cells": 36,
+      "eligible_share": 0.22929936305732485,
+      "block_index": 3
+    }
+  ],
+  "blocks_5": [
+    {
+      "block_id": "B1",
+      "row_min": 3,
+      "row_max": 9,
+      "rows": 7,
+      "cells": 34,
+      "lat_max": 0.35000000000001136,
+      "lat_min": -0.24999999999999717,
+      "nominal_target_cells": 34,
+      "eligible_share": 0.21656050955414013,
+      "block_index": 0
+    },
+    {
+      "block_id": "B2",
+      "row_min": 10,
+      "row_max": 12,
+      "rows": 3,
+      "cells": 30,
+      "lat_max": -0.3499999999999915,
+      "lat_min": -0.5499999999999943,
+      "nominal_target_cells": 30,
+      "eligible_share": 0.1910828025477707,
+      "block_index": 1
+    },
+    {
+      "block_id": "B3",
+      "row_min": 13,
+      "row_max": 15,
+      "rows": 3,
+      "cells": 27,
+      "lat_max": -0.6499999999999886,
+      "lat_min": -0.8499999999999914,
+      "nominal_target_cells": 28,
+      "eligible_share": 0.17197452229299362,
+      "block_index": 2
+    },
+    {
+      "block_id": "B4",
+      "row_min": 16,
+      "row_max": 18,
+      "rows": 3,
+      "cells": 30,
+      "lat_max": -0.95,
+      "lat_min": -1.1499999999999886,
+      "nominal_target_cells": 30,
+      "eligible_share": 0.1910828025477707,
+      "block_index": 3
+    },
+    {
+      "block_id": "B5",
+      "row_min": 19,
+      "row_max": 25,
+      "rows": 7,
+      "cells": 36,
+      "lat_max": -1.2499999999999971,
+      "lat_min": -1.8499999999999914,
+      "nominal_target_cells": 36,
+      "eligible_share": 0.22929936305732485,
+      "block_index": 4
+    }
+  ],
+  "docs_consistency": {
+    "4_blocks": {
+      "documented_holdout_cells_range": [
+        39,
+        40
+      ],
+      "actual_candidate_cell_counts": [
+        44,
+        38,
+        39,
+        36
+      ],
+      "actual_min": 36,
+      "actual_max": 44,
+      "matches_documented_holdout_range": false,
+      "documented_training_cells_after_3_buffer_range": [
+        63,
+        89
+      ],
+      "actual_candidate_training_cells_after_3_buffer": [
+        84,
+        63,
+        71,
+        91
+      ],
+      "actual_training_min": 63,
+      "actual_training_max": 91,
+      "matches_documented_training_range": false,
+      "note": "The planning tables are geometry-only and are not reproducible from the current 157 eligible cells; the 158-cell nominal record also cannot reproduce the documented holdout ranges."
+    },
+    "5_blocks": {
+      "documented_holdout_cells_range": [
+        31,
+        32
+      ],
+      "actual_candidate_cell_counts": [
+        34,
+        30,
+        27,
+        30,
+        36
+      ],
+      "actual_min": 27,
+      "actual_max": 36,
+      "matches_documented_holdout_range": false,
+      "documented_training_cells_after_3_buffer_range": [
+        64,
+        95
+      ],
+      "actual_candidate_training_cells_after_3_buffer": [
+        93,
+        78,
+        72,
+        80,
+        91
+      ],
+      "actual_training_min": 72,
+      "actual_training_max": 93,
+      "matches_documented_training_range": true,
+      "note": "The planning tables are geometry-only and are not reproducible from the current 157 eligible cells; the 158-cell nominal record also cannot reproduce the documented holdout ranges."
+    }
+  },
+  "buffer_merge_violations": 0,
+  "architecture_compatibility_status": "PASS",
+  "blocking_issues": [
+    {
+      "id": "D1",
+      "issue": "No approved spatial block assignment artifact or exact latitude boundaries exist.",
+      "recommendation": "Approve the deterministic minimax contiguous-row algorithm and candidate boundaries in block_boundaries.json.",
+      "status": "PENDING_APPROVAL"
+    },
+    {
+      "id": "D2",
+      "issue": "The approved 3-cell buffer does not eliminate direct patch overlap: training cells at Chebyshev distance 4-6 still share at least one input pixel with holdout patches.",
+      "recommendation": "Retain 3-cell as a documented sensitivity, but use a 6-cell exclusion buffer for strict no-direct-overlap primary spatial inference.",
+      "status": "PENDING_APPROVAL"
+    },
+    {
+      "id": "D3",
+      "issue": "Protocol A requires an inner temporal validation split within training years that is not part of the approved partitions.",
+      "recommendation": "Use protocol C as the primary combined space-time protocol; keep A as a secondary pure-spatial diagnostic only after the inner split is authorized.",
+      "status": "PENDING_APPROVAL"
+    },
+    {
+      "id": "D4",
+      "issue": "The existing Task 10D global scalers include all spatial blocks and are not fold-specific.",
+      "recommendation": "In a future authorized implementation, refit MLP and spatial scalers per spatial fold using only training cells/dates outside the holdout block and buffer.",
+      "status": "PENDING_APPROVAL"
+    }
+  ],
+  "recommended_protocol": "C",
+  "recommended_buffer_width_cells": 6
+}

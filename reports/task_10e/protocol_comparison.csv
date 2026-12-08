@@ -1,0 +1,25 @@
+protocol,buffer_width_cells,fold_block,train_cells,train_samples,train_positive,validation_samples,validation_positive,test_cells,test_samples,test_positive,train_label_date_min,train_label_date_max,test_label_date_min,test_label_date_max,temporal_isolation,test_labels_used_for_threshold,notes
+A,3,B1,84,613032,30659,0,0,44,321112,16059,1998-01-08,2017-12-31,1998-01-08,2017-12-31,partial,False,inner temporal validation within training years required; not authorized yet
+B,3,B1,84,849576,40812,0,0,44,445016,21456,1998-01-08,2025-09-30,1998-01-08,2025-09-30,no,False,no temporal validation; training includes validation and test years of other blocks
+C,3,B1,84,613032,30659,122136,4366,44,59928,2840,1998-01-08,2017-12-31,2022-01-08,2025-09-30,yes,False,non-heldout blocks in validation years
+A,3,B2,63,459774,22994,0,0,38,277324,13869,1998-01-08,2017-12-31,1998-01-08,2017-12-31,partial,False,inner temporal validation within training years required; not authorized yet
+B,3,B2,63,637182,30852,0,0,38,384332,18367,1998-01-08,2025-09-30,1998-01-08,2025-09-30,no,False,no temporal validation; training includes validation and test years of other blocks
+C,3,B2,63,459774,22994,91602,3396,38,51756,2417,1998-01-08,2017-12-31,2022-01-08,2025-09-30,yes,False,non-heldout blocks in validation years
+A,3,B3,71,518158,25914,0,0,39,284622,14234,1998-01-08,2017-12-31,1998-01-08,2017-12-31,partial,False,inner temporal validation within training years required; not authorized yet
+B,3,B3,71,718094,34662,0,0,39,394446,18853,1998-01-08,2025-09-30,1998-01-08,2025-09-30,no,False,no temporal validation; training includes validation and test years of other blocks
+C,3,B3,71,518158,25914,103234,3995,39,53118,2616,1998-01-08,2017-12-31,2022-01-08,2025-09-30,yes,False,non-heldout blocks in validation years
+A,3,B4,91,664118,33213,0,0,36,262728,13140,1998-01-08,2017-12-31,1998-01-08,2017-12-31,partial,False,inner temporal validation within training years required; not authorized yet
+B,3,B4,91,920374,44120,0,0,36,364104,17621,1998-01-08,2025-09-30,1998-01-08,2025-09-30,no,False,no temporal validation; training includes validation and test years of other blocks
+C,3,B4,91,664118,33213,132314,5116,36,49032,2614,1998-01-08,2017-12-31,2022-01-08,2025-09-30,yes,False,non-heldout blocks in validation years
+A,6,B1,56,408688,20440,0,0,44,321112,16059,1998-01-08,2017-12-31,1998-01-08,2017-12-31,partial,False,inner temporal validation within training years required; not authorized yet
+B,6,B1,56,566384,27362,0,0,44,445016,21456,1998-01-08,2025-09-30,1998-01-08,2025-09-30,no,False,no temporal validation; training includes validation and test years of other blocks
+C,6,B1,56,408688,20440,81424,2881,44,59928,2840,1998-01-08,2017-12-31,2022-01-08,2025-09-30,yes,False,non-heldout blocks in validation years
+A,6,B2,26,189748,9490,0,0,38,277324,13869,1998-01-08,2017-12-31,1998-01-08,2017-12-31,partial,False,inner temporal validation within training years required; not authorized yet
+B,6,B2,26,262964,12810,0,0,38,384332,18367,1998-01-08,2025-09-30,1998-01-08,2025-09-30,no,False,no temporal validation; training includes validation and test years of other blocks
+C,6,B2,26,189748,9490,37804,1413,38,51756,2417,1998-01-08,2017-12-31,2022-01-08,2025-09-30,yes,False,non-heldout blocks in validation years
+A,6,B3,26,189748,9489,0,0,39,284622,14234,1998-01-08,2017-12-31,1998-01-08,2017-12-31,partial,False,inner temporal validation within training years required; not authorized yet
+B,6,B3,26,262964,12756,0,0,39,394446,18853,1998-01-08,2025-09-30,1998-01-08,2025-09-30,no,False,no temporal validation; training includes validation and test years of other blocks
+C,6,B3,26,189748,9489,37804,1546,39,53118,2616,1998-01-08,2017-12-31,2022-01-08,2025-09-30,yes,False,non-heldout blocks in validation years
+A,6,B4,64,467072,23359,0,0,36,262728,13140,1998-01-08,2017-12-31,1998-01-08,2017-12-31,partial,False,inner temporal validation within training years required; not authorized yet
+B,6,B4,64,647296,31152,0,0,36,364104,17621,1998-01-08,2025-09-30,1998-01-08,2025-09-30,no,False,no temporal validation; training includes validation and test years of other blocks
+C,6,B4,64,467072,23359,93056,3645,36,49032,2614,1998-01-08,2017-12-31,2022-01-08,2025-09-30,yes,False,non-heldout blocks in validation years

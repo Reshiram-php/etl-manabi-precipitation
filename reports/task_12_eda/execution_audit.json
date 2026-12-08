@@ -1,0 +1,183 @@
+{
+  "artifacts": {
+    "TASK_12_EDA_REPORT.md": "38c8e3c013e937937c761f9433a17aca35f02faebd43c47a9055743ea5995dea",
+    "figures/01_train_label_prevalence_by_cell.svg": "085bdb0353f8e5daa6180a2f3aa047f0656bd4915e029edf2f13561c5d00d528",
+    "figures/02_train_label_monthly_prevalence.svg": "94542dd900aa15fa572257a0ed548f4df374e692ba2124e695a2eebbf9fd8a06",
+    "figures/03_train_daily_precipitation_distribution.svg": "f4e0d59a5eaee6c82a7b282c8daf737e565b91483212a0ab2c78cbcf65f75df7",
+    "figures/04_train_precipitation_monthly_climatology.svg": "931a25551c2761931a2154abcd6f1ad2ad32b860a34fcb9f7dd3d1504cd37e40",
+    "figures/05_train_wet_day_fraction_by_cell.svg": "b295be042fcc77c9d7a746d40fd68d3a80c4daaa5cdefd41356babd85998aa01",
+    "figures/06_train_mlp_lag_distribution.svg": "71a4fcc6af94eb497393dd8bb7e8155e7c763ebf0e77510d34888efcc3863dde",
+    "input_register.csv": "bf2f790f4cde2870d14c9b830f29f96080045312ab83490806afa24ecd77b52d",
+    "scripts/build_task_12_eda.py": "e8941d812f4ecd918b0ebebe9f11ff956466c3d37ae7e19f69bc702c38e9686d",
+    "scripts/finalize_task_12_eda.py": "52f6fa5ac2538bf0bf1cff6e01ce141e3a8c3c39fbbcd290a95b7cbff4118ba0",
+    "scripts/validate_task_12_eda.py": "83281c948d312c4aa5cf7075132ca29223f3b784be68590ce8f81820ceb1d0b0",
+    "tests/test_task_12_eda.py": "dbdf918d7141f420141953bc686aac723100fe0b20c137a980383069ed20856f",
+    "train_cell_summary.csv": "3217462da31a90d366f48eea0345390b998206b5161194847d090410351031b2",
+    "train_data_inventory.json": "ab6aaf455d2ed8a2b0e1053c3d6693b85b3535b89b85e19806e3f1eeb9efb480",
+    "train_feature_summary.json": "95ec7b38a648347a63610e9817ab48e35aaf2451242a43c64054c659e8197e74",
+    "train_read_isolation_audit.json": "b6532ce5b74bf7480202e077957e0c6808d62732c2d76c684f44a675e122e7ce",
+    "train_temporal_summary.csv": "66cf6ec95e8be3a9e91379f81f1b2fd72e8c95b8688e03339e9a47ee58a5ed9a"
+  },
+  "commands": [
+    {
+      "command": "D:\\manabi-flood-prediction\\.venv\\Scripts\\python.exe D:\\manabi-flood-prediction\\reports\\task_12_eda\\scripts\\build_task_12_eda.py",
+      "name": "build",
+      "returncode": 0,
+      "status": "PASS",
+      "summary": {
+        "decompressed_bytes": 138264760,
+        "isolation_status": "PASS",
+        "outputs": [
+          "TASK_12_EDA_REPORT.md",
+          "train_data_inventory.json",
+          "train_feature_summary.json",
+          "train_cell_summary.csv",
+          "train_temporal_summary.csv",
+          "train_read_isolation_audit.json",
+          "figures/01_train_label_prevalence_by_cell.svg",
+          "figures/02_train_label_monthly_prevalence.svg",
+          "figures/03_train_daily_precipitation_distribution.svg",
+          "figures/04_train_precipitation_monthly_climatology.svg",
+          "figures/05_train_wet_day_fraction_by_cell.svg",
+          "figures/06_train_mlp_lag_distribution.svg",
+          "input_register.csv"
+        ],
+        "read_count": 15,
+        "status": "PASS",
+        "target_cells": 157,
+        "test_payload_bytes_decompressed": 0,
+        "train_positive": 57302,
+        "train_prevalence": 0.05001108409423749,
+        "train_samples": 1145786,
+        "validation_payload_bytes_decompressed": 0
+      }
+    },
+    {
+      "command": "D:\\manabi-flood-prediction\\.venv\\Scripts\\python.exe D:\\manabi-flood-prediction\\reports\\task_12_eda\\scripts\\validate_task_12_eda.py",
+      "name": "validate",
+      "returncode": 0,
+      "status": "PASS",
+      "summary": {
+        "audit_records": 15,
+        "checks": 1786,
+        "checksum_verified": false,
+        "decompressed_bytes": 138264760,
+        "outputs": 13,
+        "static_reads": 5,
+        "status": "PASS",
+        "strict_prefix_reads": 10,
+        "undecompressed_bytes": 53386947
+      }
+    },
+    {
+      "command": "D:\\manabi-flood-prediction\\.venv\\Scripts\\python.exe -m unittest discover -s D:\\manabi-flood-prediction\\reports\\task_12_eda\\tests -v",
+      "name": "tests",
+      "returncode": 0,
+      "status": "PASS",
+      "summary": {
+        "ok": true,
+        "tests_run": 14
+      }
+    }
+  ],
+  "environment": {
+    "numpy": "2.4.6",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.15",
+    "working_directory": "D:\\manabi-flood-prediction"
+  },
+  "existing_task10_checksum_verification": {
+    "entries_verified": 182,
+    "failures": [],
+    "manifests": [
+      "reports/task_10b/checksums.sha256",
+      "reports/task_10b_1_audit/checksums.sha256",
+      "reports/task_10c/checksums.sha256",
+      "reports/task_10d/checksums.sha256",
+      "reports/task_10e/checksums.sha256",
+      "reports/task_10f/checksums.sha256"
+    ],
+    "status": "PASS"
+  },
+  "finalization": {
+    "checksum_algorithm": "SHA-256",
+    "checksum_manifest": "checksums.sha256",
+    "checksum_manifest_self_excluded": true,
+    "output_register": "output_register.csv",
+    "validation_run_before_checksum_manifest_creation": true
+  },
+  "generated_at_utc": "2026-12-06T05:39:34.621891+00:00",
+  "inputs": [
+    {
+      "bytes": 1892283,
+      "path": "data/processed/task_10c/sample_index.npz",
+      "read_mode": "DEFLATED C-order prefix",
+      "sha256": "e9a629b377b7f60dd71025d1bdeae75612bd61c2cc88d829abaf398f97191da0",
+      "split_scope": "train prefix only"
+    },
+    {
+      "bytes": 10261639,
+      "path": "data/processed/imerg_v07_manabi_timeseries.npz",
+      "read_mode": "DEFLATED C-order prefix/full static",
+      "sha256": "157a004b076ef40714e4e5d64f51f108e5f61fb30e32fa9a6da6a1b959cfe017",
+      "split_scope": "train history prefix only"
+    },
+    {
+      "bytes": 13810,
+      "path": "data/processed/imerg_v07_manabi_thresholds.npz",
+      "read_mode": "DEFLATED full train-independent metadata",
+      "sha256": "960f02baaeaf7e27a41c5d12ce4ddbb9f44357695dc18f9717d9303b1aa1014e",
+      "split_scope": "static metadata"
+    },
+    {
+      "bytes": 9297,
+      "path": "data/processed/task_10f/spatial_block_assignment.csv",
+      "read_mode": "standard CSV",
+      "sha256": "1ec8950040135f6bbfbb5c0ac684aff37483aa45669c85b0c530bdcbc9603d83",
+      "split_scope": "static metadata"
+    },
+    {
+      "bytes": 1789,
+      "path": "data/processed/task_10f/approved_configuration.json",
+      "read_mode": "standard JSON",
+      "sha256": "a560d51a20d04c44ce35637bf02b58e5cf4a5d13c56ed5da617d2073f78c7532",
+      "split_scope": "static metadata"
+    }
+  ],
+  "limitations": [
+    "Descriptive training-only EDA; no model training, benchmarking, or selection.",
+    "Validation and test features, labels, precipitation values, and metrics were not inspected.",
+    "No validation/test payload bytes were decompressed."
+  ],
+  "physical_isolation": {
+    "denied_members_opened": 0,
+    "mixed_prefix_read_count": 10,
+    "no_validation_or_test_payload_decompressed": true,
+    "read_count": 15,
+    "test_payload_bytes_decompressed": 0,
+    "total_compressed_bytes_read": 7957726,
+    "total_decompressed_bytes": 138264760,
+    "total_uncompressed_bytes_not_decompressed": 53386947,
+    "train_only_or_static_read_count": 5,
+    "train_prefix_violations": 0,
+    "validation_payload_bytes_decompressed": 0
+  },
+  "prefix_validation": {
+    "history_consecutive": true,
+    "history_date_end": "2017-12-30",
+    "history_date_start": "1998-01-01",
+    "history_precedes_label": true,
+    "history_within_training_span": true,
+    "label_date_end": "2017-12-31",
+    "label_date_start": "1998-01-08",
+    "labels_binary": true,
+    "precipitation_valid": true,
+    "target_cells": 157,
+    "train_history_days": 7304,
+    "train_label_dates": 7298,
+    "train_samples": 1145786
+  },
+  "scope": "training-only EDA with strict physical NPZ read isolation",
+  "status": "PASS",
+  "task": "12"
+}

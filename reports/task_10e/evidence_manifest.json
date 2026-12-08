@@ -1,0 +1,187 @@
+{
+  "task": "10E",
+  "generated_at_utc": "2026-12-06T02:16:53.604285+00:00",
+  "zip_path": "reports/task_10e_spatial_design_evidence.zip",
+  "scope": "spatial design audit only; no training; no datasets created",
+  "excluded_large_artifacts": [
+    "imerg_v07_manabi_labels.npz",
+    "imerg_v07_manabi_thresholds.npz",
+    "imerg_v07_manabi_timeseries.npz",
+    "mlp_test.npz",
+    "mlp_train.npz",
+    "mlp_validation.npz",
+    "spatial_fit_context_mask.npz"
+  ],
+  "files": [
+    {
+      "path": "reports/task_10e/TASK_10E_REPORT.md",
+      "sha256": "762ae8a0f48c663336aa88fe186d3c58a82a9b4465b864e0ac5f03666941d4e6",
+      "bytes": 20919
+    },
+    {
+      "path": "reports/task_10e/architecture_compatibility.json",
+      "sha256": "fea593f496f7d3abfab2c098625072859cbef006f0e3975996ebe895fcb46064",
+      "bytes": 902
+    },
+    {
+      "path": "reports/task_10e/audit_summary.json",
+      "sha256": "804448f302ccff9949a5b0fb161f88ec3f0e3d7fc57d1f18465318911a2281a7",
+      "bytes": 6675
+    },
+    {
+      "path": "reports/task_10e/block_boundaries.json",
+      "sha256": "335e755f6c70054333882aebc169f04339aa5c2a4975c2c7f20c357d8fee9103",
+      "bytes": 5649
+    },
+    {
+      "path": "reports/task_10e/block_distribution_by_split.csv",
+      "sha256": "2b4152bd447e5b70fa5853398265101250c0e29e29d5af3e4b0df04ebf9f24ee",
+      "bytes": 1764
+    },
+    {
+      "path": "reports/task_10e/block_geometry_summary.csv",
+      "sha256": "fe44f0708819c93ec01641b41c9ad0b91b546536f69f3698dc7d3a29d61a155f",
+      "bytes": 712
+    },
+    {
+      "path": "reports/task_10e/buffer_analysis.csv",
+      "sha256": "b36b410433d4120f7e936ae9521f0eaaca53338a4163a6ac13cc80ebaeaad81e",
+      "bytes": 2626
+    },
+    {
+      "path": "reports/task_10e/buffer_geometry_audit.json",
+      "sha256": "2a25e2996731ab4f3183fffc5811d7af8464cb5cc83b236eea1d85e6479223ff",
+      "bytes": 4250
+    },
+    {
+      "path": "reports/task_10e/buffer_overlap_zone.csv",
+      "sha256": "8b47b8f6fcecd1fb165758de7aa0bb79f42afa7c24540040db91a2a7f8a09088",
+      "bytes": 1429
+    },
+    {
+      "path": "reports/task_10e/buffer_sensitivity.json",
+      "sha256": "3db16cb9cceee281027ca8909462b75aed835f75acd7c285a876dbb9a9ef9c76",
+      "bytes": 31197
+    },
+    {
+      "path": "reports/task_10e/checksums.sha256",
+      "sha256": "600593dccb6d29b115f70ff03c44166d84eadaca74e476e139e534e31e4276a7",
+      "bytes": 3582
+    },
+    {
+      "path": "reports/task_10e/design_decision_required.json",
+      "sha256": "c5eb6a4d7e9a9f081fdadebdd14a9620d4e410e393a5cf81893f43352990893f",
+      "bytes": 2038
+    },
+    {
+      "path": "reports/task_10e/distribution_audit.json",
+      "sha256": "c2602cc48b4088b50f35d11a1460c6058833569b51f1a04103a8624f9a1262eb",
+      "bytes": 13436
+    },
+    {
+      "path": "reports/task_10e/documentation_consistency.json",
+      "sha256": "2c9fe07c9dd19b42b6f6221cd7a90f4ac0f99776accaaed6c86cdd266e7e9318",
+      "bytes": 2418
+    },
+    {
+      "path": "reports/task_10e/eligible_target_cells.csv",
+      "sha256": "089e19acb90834df37628bab2f47dfc42bd985ae2820cce62a83a0fe09418960",
+      "bytes": 11109
+    },
+    {
+      "path": "reports/task_10e/excluded_target_cells.csv",
+      "sha256": "55bb1ea2de09a62108409ca6552f53029d50436485ee3e946f87cfd1f91e4253",
+      "bytes": 213
+    },
+    {
+      "path": "reports/task_10e/execution_audit.json",
+      "sha256": "b837f861d818e2d5068ba9c7b53616538dbc6d9cdaa7ff15183d92f6a8385009",
+      "bytes": 196
+    },
+    {
+      "path": "reports/task_10e/fold_buffer_summary.csv",
+      "sha256": "312a422f6d769c042e204235eab6b5c33e0c0610c0e5581649099f23ebde4487",
+      "bytes": 1420
+    },
+    {
+      "path": "reports/task_10e/input_register.csv",
+      "sha256": "384dfcb2ab025be3738c62dbe8a60fa05adf93662a6bbfa96278e9d0acefb6ba",
+      "bytes": 2918
+    },
+    {
+      "path": "reports/task_10e/output_register.csv",
+      "sha256": "d653e2d843494258acc511e647ee40aa0240b7af11f7dfcbd69b4881869196c0",
+      "bytes": 3417
+    },
+    {
+      "path": "reports/task_10e/protocol_comparison.csv",
+      "sha256": "445663ef9576eef4db31f56f1f1989a2f46e862a6e152b127b99fdde5f7f3557",
+      "bytes": 4311
+    },
+    {
+      "path": "reports/task_10e/protocol_comparison.json",
+      "sha256": "a3d31b167546dc4f23666c3b3f14c4c4f3e68385490ce50bf05c7ef498d21160",
+      "bytes": 17844
+    },
+    {
+      "path": "reports/task_10e/protocol_comparison.svg",
+      "sha256": "43876ff90fa3e765f22ea1395b10e46d133e2ea5a029a4625c2e6a42769c217a",
+      "bytes": 3094
+    },
+    {
+      "path": "reports/task_10e/risks_and_limitations.md",
+      "sha256": "202b143e09420ac6ab86af6ada4ccc362d83bfa68b0006e148bbe3e46bcd876f",
+      "bytes": 2108
+    },
+    {
+      "path": "reports/task_10e/scripts/build_figures.py",
+      "sha256": "c70d976d24980fd99a3e1802407f69fce6ab598977e65e0c388d2437706c1670",
+      "bytes": 6314
+    },
+    {
+      "path": "reports/task_10e/scripts/finalize_task_10e.py",
+      "sha256": "639b60437b26245a8d7e21909a08e5a44ac545dbc91bc3229dfb105734a94e58",
+      "bytes": 19628
+    },
+    {
+      "path": "reports/task_10e/scripts/package_evidence.py",
+      "sha256": "289b22dfd8ac72ee9ab8161cb9cde3b89680db0dc78622ce9dcb20798f80cb42",
+      "bytes": 5954
+    },
+    {
+      "path": "reports/task_10e/scripts/spatial_design_audit.py",
+      "sha256": "197b93c0ef23818d06f3c7ba077d29439e6c3cf74099b697aa2038c39870d31b",
+      "bytes": 47544
+    },
+    {
+      "path": "reports/task_10e/spatial_blocks_4.csv",
+      "sha256": "4dbbb2c8c970f01342364754aae8f3d82f976b500e1c5ffefa8dbf73a893b6d1",
+      "bytes": 9195
+    },
+    {
+      "path": "reports/task_10e/spatial_blocks_4.svg",
+      "sha256": "9d580de46347364b17ca328ce846b73cece337213aad8195481dbd8742017c4d",
+      "bytes": 66310
+    },
+    {
+      "path": "reports/task_10e/spatial_blocks_5.csv",
+      "sha256": "89c3a3a33a98c0b6bac8ff840f04e2a3f1fc805fcbc52eacd142e1be027e8c7f",
+      "bytes": 9171
+    },
+    {
+      "path": "reports/task_10e/spatial_blocks_5.svg",
+      "sha256": "b20a690b8e054a902034cc0d8f2ede3d68bbf245078ef3249522bdc46ba0d672",
+      "bytes": 66453
+    },
+    {
+      "path": "reports/task_10e/test_results.json",
+      "sha256": "34e047d247297970282e2b91e8b9fe5599bc1273bc5511039bd655e9036030c9",
+      "bytes": 2110
+    },
+    {
+      "path": "reports/task_10e/tests/test_spatial_design.py",
+      "sha256": "ede2ff022471bf86c07b02bcb578db0db8be95630b7052c4e9fcffb19156224e",
+      "bytes": 25671
+    }
+  ]
+}

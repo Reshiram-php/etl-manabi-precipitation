@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img">
+<title>Training daily precipitation distribution</title>
+<desc>Histogram of training-only target-cell daily precipitation</desc>
+<rect x="0.00" y="0.00" width="900.00" height="520.00" fill="#ffffff" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="90.00" y="40.00" font-family="Segoe UI, Arial, sans-serif" font-size="20" text-anchor="start" font-weight="700" fill="#222222">Training daily precipitation distribution</text>
+<text x="90.00" y="62.00" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#555555">Target-cell daily values, 1998-01-01 to 2017-12-30</text>
+<line x1="90.00" y1="412.00" x2="850.00" y2="412.00" stroke="#e3e3e3" stroke-width="0.80"/>
+<text x="80.00" y="416.00" font-family="Segoe UI, Arial, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#555555">0</text>
+<line x1="90.00" y1="329.50" x2="850.00" y2="329.50" stroke="#e3e3e3" stroke-width="0.80"/>
+<text x="80.00" y="333.50" font-family="Segoe UI, Arial, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#555555">27</text>
+<line x1="90.00" y1="247.00" x2="850.00" y2="247.00" stroke="#e3e3e3" stroke-width="0.80"/>
+<text x="80.00" y="251.00" font-family="Segoe UI, Arial, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#555555">782</text>
+<line x1="90.00" y1="164.50" x2="850.00" y2="164.50" stroke="#e3e3e3" stroke-width="0.80"/>
+<text x="80.00" y="168.50" font-family="Segoe UI, Arial, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#555555">21,917</text>
+<line x1="90.00" y1="82.00" x2="850.00" y2="82.00" stroke="#e3e3e3" stroke-width="0.80"/>
+<text x="80.00" y="86.00" font-family="Segoe UI, Arial, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#555555">613,373</text>
+<rect x="99.12" y="82.00" width="57.76" height="330.00" fill="#2b6ea6" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="128.00" y="430.00" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#444444">0</text>
+<rect x="175.12" y="125.40" width="57.76" height="286.60" fill="#2b6ea6" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="204.00" y="430.00" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#444444">0.1</text>
+<rect x="251.12" y="139.66" width="57.76" height="272.34" fill="#2b6ea6" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="280.00" y="430.00" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#444444">0.5</text>
+<rect x="327.12" y="136.09" width="57.76" height="275.91" fill="#2b6ea6" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="356.00" y="430.00" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#444444">1</text>
+<rect x="403.12" y="126.95" width="57.76" height="285.05" fill="#2b6ea6" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="432.00" y="430.00" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#444444">2</text>
+<rect x="479.12" y="134.33" width="57.76" height="277.67" fill="#2b6ea6" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="508.00" y="430.00" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#444444">5</text>
+<rect x="555.12" y="137.98" width="57.76" height="274.02" fill="#2b6ea6" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="584.00" y="430.00" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#444444">10</text>
+<rect x="631.12" y="144.40" width="57.76" height="267.60" fill="#2b6ea6" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="660.00" y="430.00" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#444444">20</text>
+<rect x="707.12" y="184.51" width="57.76" height="227.49" fill="#2b6ea6" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="736.00" y="430.00" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#444444">50</text>
+<rect x="783.12" y="236.64" width="57.76" height="175.36" fill="#2b6ea6" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="812.00" y="430.00" font-family="Segoe UI, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#444444">100+</text>
+<line x1="90.00" y1="412.00" x2="850.00" y2="412.00" stroke="#444444" stroke-width="1.00"/>
+<text x="90.00" y="460.00" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">Daily precipitation bin (mm/day)</text>
+<text x="36.00" y="247.00" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">Count (log scale)</text>
+<text x="850.00" y="98.00" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#555555">Total target-cell days: 1,146,728</text>
+</svg>

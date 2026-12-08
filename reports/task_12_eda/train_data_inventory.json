@@ -1,0 +1,196 @@
+{
+  "approved_task10f_configuration": {
+    "approval_source": "User approval of Task 10E decisions D1-D4, 2026-12-06",
+    "approved_decisions": {
+      "D1": "4 contiguous latitudinal blocks selected by deterministic minimax over 157 eligible cells",
+      "D2": "6-cell Chebyshev primary exclusion buffer; 3-cell buffer retained only for sensitivity",
+      "D3": "Protocol C is primary; protocol A is deferred and not implemented",
+      "D4": "Independent fold-specific MLP and spatial scalers"
+    },
+    "excluded_cell": {
+      "cell_id": "G13C08",
+      "reason": "not_in_geographic_target_mask",
+      "target_cell_id": "T13C08"
+    },
+    "patch_materialization": "lazy_on_demand_only",
+    "primary": {
+      "blocks": 4,
+      "buffer_width_cells": 6,
+      "fold_count": 4,
+      "protocol": "C",
+      "scheme": "4_blocks"
+    },
+    "protocol_a": "NOT_IMPLEMENTED",
+    "sensitivity": {
+      "blocks": 5,
+      "buffer_width_cells": 3,
+      "fold_count": 5,
+      "protocol": "C",
+      "scheme": "5_blocks"
+    },
+    "sources": {
+      "architecture_compatibility": "reports/task_10e/architecture_compatibility.json",
+      "block_boundaries": "reports/task_10e/block_boundaries.json",
+      "buffer_analysis": "reports/task_10e/buffer_analysis.csv",
+      "checksums": "reports/task_10e/checksums.sha256",
+      "protocol_comparison": "reports/task_10e/protocol_comparison.json",
+      "report": "reports/task_10e/TASK_10E_REPORT.md"
+    },
+    "status": "PASS",
+    "task": "10F",
+    "temporal_partitions": {
+      "purge_dates": [
+        "2018-01-01..2018-01-07",
+        "2022-01-01..2022-01-07"
+      ],
+      "test": [
+        "2022-01-08",
+        "2025-09-30"
+      ],
+      "train": [
+        "1998-01-08",
+        "2017-12-31"
+      ],
+      "validation": [
+        "2018-01-08",
+        "2021-12-31"
+      ]
+    },
+    "training_performed": false
+  },
+  "feature_summary": {
+    "history_validation": {
+      "history_consecutive": true,
+      "history_maximum": 7303,
+      "history_minimum": 0,
+      "history_precedes_label": true,
+      "history_shape": [
+        1145786,
+        7
+      ],
+      "history_steps": 7,
+      "history_within_training_span": true,
+      "label_index_maximum": 7304,
+      "label_index_minimum": 7,
+      "lag_finite_nonnegative": true,
+      "train_samples": 1145786
+    },
+    "lag_rows": 7,
+    "raw_precipitation_distribution": {
+      "count": 1146728,
+      "maximum": 273.64996337890625,
+      "mean": 3.6888129711151123,
+      "minimum": 0.0,
+      "p50": 0.044999998062849045,
+      "p90": 10.989999771118164,
+      "p95": 20.76500129699707,
+      "p99": 49.06500244140625,
+      "std": 10.053954124450684,
+      "wet_count": 628593,
+      "wet_fraction": 0.5481622494610754,
+      "zero_count": 518135,
+      "zero_fraction": 0.45183775053892467
+    },
+    "target_cell_days": 1146728
+  },
+  "input_artifacts": [
+    {
+      "bytes": 1892283,
+      "members_read": "label_date_indices; history_indices; target_cell_ids; target_storage_rows; target_storage_cols; label_date; labels",
+      "path": "data/processed/task_10c/sample_index.npz",
+      "read_mode": "DEFLATED C-order prefix",
+      "role": "training sample index, metadata, and labels",
+      "sha256": "e9a629b377b7f60dd71025d1bdeae75612bd61c2cc88d829abaf398f97191da0",
+      "split_scope": "train prefix only"
+    },
+    {
+      "bytes": 10261639,
+      "members_read": "precipitation; precipitation_cnt; dates; lat; lon",
+      "path": "data/processed/imerg_v07_manabi_timeseries.npz",
+      "read_mode": "DEFLATED C-order prefix/full static",
+      "role": "training precipitation and date history",
+      "sha256": "157a004b076ef40714e4e5d64f51f108e5f61fb30e32fa9a6da6a1b959cfe017",
+      "split_scope": "train history prefix only"
+    },
+    {
+      "bytes": 13810,
+      "members_read": "target_cell_id; q95_all; final_eligible",
+      "path": "data/processed/imerg_v07_manabi_thresholds.npz",
+      "read_mode": "DEFLATED full train-independent metadata",
+      "role": "static q95 metadata and eligibility",
+      "sha256": "960f02baaeaf7e27a41c5d12ce4ddbb9f44357695dc18f9717d9303b1aa1014e",
+      "split_scope": "static metadata"
+    },
+    {
+      "bytes": 9297,
+      "members_read": "CSV columns",
+      "path": "data/processed/task_10f/spatial_block_assignment.csv",
+      "read_mode": "standard CSV",
+      "role": "approved target-cell and spatial-block metadata",
+      "sha256": "1ec8950040135f6bbfbb5c0ac684aff37483aa45669c85b0c530bdcbc9603d83",
+      "split_scope": "static metadata"
+    },
+    {
+      "bytes": 1789,
+      "members_read": "JSON",
+      "path": "data/processed/task_10f/approved_configuration.json",
+      "read_mode": "standard JSON",
+      "role": "approved Task10F configuration reference",
+      "sha256": "a560d51a20d04c44ce35637bf02b58e5cf4a5d13c56ed5da617d2073f78c7532",
+      "split_scope": "static metadata"
+    }
+  ],
+  "not_accessed": [
+    "validation/test labels",
+    "validation/test precipitation values",
+    "validation/test feature values",
+    "validation/test metrics",
+    "label_observation_valid",
+    "split metadata",
+    "Task10F validation/test fold members",
+    "Task10D mlp_validation.npz",
+    "Task10D mlp_test.npz",
+    "Task10C mlp_inputs_raw.npz",
+    "scaled mlp_train.npz features for raw lag statistics"
+  ],
+  "physical_isolation": {
+    "denied_members_opened": 0,
+    "mixed_prefix_read_count": 10,
+    "no_validation_or_test_payload_decompressed": true,
+    "read_count": 15,
+    "test_payload_bytes_decompressed": 0,
+    "total_compressed_bytes_read": 7957726,
+    "total_decompressed_bytes": 138264760,
+    "total_uncompressed_bytes_not_decompressed": 53386947,
+    "train_only_or_static_read_count": 5,
+    "train_prefix_violations": 0,
+    "validation_payload_bytes_decompressed": 0
+  },
+  "prefix_validation": {
+    "history_consecutive": true,
+    "history_date_end": "2017-12-30",
+    "history_date_start": "1998-01-01",
+    "history_precedes_label": true,
+    "history_within_training_span": true,
+    "label_date_end": "2017-12-31",
+    "label_date_start": "1998-01-08",
+    "labels_binary": true,
+    "precipitation_valid": true,
+    "target_cells": 157,
+    "train_history_days": 7304,
+    "train_label_dates": 7298,
+    "train_samples": 1145786
+  },
+  "scope": "training-only EDA",
+  "status": "PASS",
+  "task": "12",
+  "train_inventory": {
+    "history_days": 7304,
+    "target_cells": 157,
+    "train_negative": 1088484,
+    "train_positive": 57302,
+    "train_prevalence": 0.05001108409423749,
+    "train_samples": 1145786,
+    "unique_label_dates": 7298
+  }
+}

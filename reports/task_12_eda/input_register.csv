@@ -1,0 +1,6 @@
+path,role,bytes,sha256,split_scope,members_read,read_mode
+data/processed/task_10c/sample_index.npz,"training sample index, metadata, and labels",1892283,e9a629b377b7f60dd71025d1bdeae75612bd61c2cc88d829abaf398f97191da0,train prefix only,label_date_indices; history_indices; target_cell_ids; target_storage_rows; target_storage_cols; label_date; labels,DEFLATED C-order prefix
+data/processed/imerg_v07_manabi_timeseries.npz,training precipitation and date history,10261639,157a004b076ef40714e4e5d64f51f108e5f61fb30e32fa9a6da6a1b959cfe017,train history prefix only,precipitation; precipitation_cnt; dates; lat; lon,DEFLATED C-order prefix/full static
+data/processed/imerg_v07_manabi_thresholds.npz,static q95 metadata and eligibility,13810,960f02baaeaf7e27a41c5d12ce4ddbb9f44357695dc18f9717d9303b1aa1014e,static metadata,target_cell_id; q95_all; final_eligible,DEFLATED full train-independent metadata
+data/processed/task_10f/spatial_block_assignment.csv,approved target-cell and spatial-block metadata,9297,1ec8950040135f6bbfbb5c0ac684aff37483aa45669c85b0c530bdcbc9603d83,static metadata,CSV columns,standard CSV
+data/processed/task_10f/approved_configuration.json,approved Task10F configuration reference,1789,a560d51a20d04c44ce35637bf02b58e5cf4a5d13c56ed5da617d2073f78c7532,static metadata,JSON,standard JSON

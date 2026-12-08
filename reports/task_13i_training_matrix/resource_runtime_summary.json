@@ -1,0 +1,469 @@
+{
+  "task": "13I",
+  "generated_utc": "2026-12-07T07:37:43.383891+00:00",
+  "max_total_hours": 30.0,
+  "observed_total_wall_hours": 4.490500264722226,
+  "runs": [
+    {
+      "run_id": "T11-MLP-M",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 134.95997010000428,
+      "wall_hours": 0.03748888058333452,
+      "epochs_completed": 9,
+      "best_epoch": 1,
+      "best_validation_ap": 0.11487335619094943,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-M/best.pt",
+        "size_bytes": 120846,
+        "sha256": "70bb162b607fb12aca930728f181111d391162316cde929d27c3726a6f0ddc88"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-M/last.pt",
+        "size_bytes": 125710,
+        "sha256": "deedf71f1388aa8431220f1ac7588f4fbaa135557d2652dd47d32d0ebb860de7"
+      }
+    },
+    {
+      "run_id": "T11-CNN-M",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 1457.8526188000033,
+      "wall_hours": 0.40495906077777866,
+      "epochs_completed": 11,
+      "best_epoch": 3,
+      "best_validation_ap": 0.1333440706451846,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-M/best.pt",
+        "size_bytes": 895011,
+        "sha256": "112ed8c19e8ea9b7c74398b694bc5bca6698a57f22785bfd7ac3c0f3c604e1f1"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-M/last.pt",
+        "size_bytes": 899491,
+        "sha256": "e6b97ac4a13da8dcf7598fd64c70abda78e9785e085bb859bc19d829a3012933"
+      }
+    },
+    {
+      "run_id": "T11-MLP-SPAT-B1",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 85.05665279999812,
+      "wall_hours": 0.02362684799999948,
+      "epochs_completed": 14,
+      "best_epoch": 6,
+      "best_validation_ap": 0.13504252860087182,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-SPAT-B1/best.pt",
+        "size_bytes": 123726,
+        "sha256": "3729814970a0afd3cd5e231dc881afb15d086ab6d58c52ad97d541bb33717248"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-SPAT-B1/last.pt",
+        "size_bytes": 128206,
+        "sha256": "221f6bc18ea4e8f2071c57facb254615c6b9eabb64714ce6c6893582115c292c"
+      }
+    },
+    {
+      "run_id": "T11-MLP-SPAT-B2",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 34.57184380000399,
+      "wall_hours": 0.009603289944445552,
+      "epochs_completed": 9,
+      "best_epoch": 1,
+      "best_validation_ap": 0.1319639824060304,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-SPAT-B2/best.pt",
+        "size_bytes": 120846,
+        "sha256": "4a1d246ce6e5765a6b8d444bcde4cef5479457d24c674c501593f7c83803b7bb"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-SPAT-B2/last.pt",
+        "size_bytes": 125646,
+        "sha256": "f589dc35963c0b9d925e4b6d972418ac37c74b9ec31301dd7134633688cd0937"
+      }
+    },
+    {
+      "run_id": "T11-MLP-SPAT-B3",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 40.68448389999685,
+      "wall_hours": 0.011301245527776902,
+      "epochs_completed": 11,
+      "best_epoch": 3,
+      "best_validation_ap": 0.10091792850697208,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-SPAT-B3/best.pt",
+        "size_bytes": 122190,
+        "sha256": "19a3f17a3bcf2605231607b0301f55dfc98613b82d9836727be0d7b1ba433799"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-SPAT-B3/last.pt",
+        "size_bytes": 126606,
+        "sha256": "1d85b9256fb06a4701a69bf2b287ffd4259cbf0b913eb1b0190aa8482e1e6fc5"
+      }
+    },
+    {
+      "run_id": "T11-MLP-SPAT-B4",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 71.98091900000145,
+      "wall_hours": 0.019994699722222623,
+      "epochs_completed": 10,
+      "best_epoch": 2,
+      "best_validation_ap": 0.11051410869782208,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-SPAT-B4/best.pt",
+        "size_bytes": 121742,
+        "sha256": "d17a359838dd387c091f38920377b6b36e4da451e5160e2c177e765088dd200a"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-SPAT-B4/last.pt",
+        "size_bytes": 126222,
+        "sha256": "1d53182756b1ab55fb66086e921c00202123593b53f2711eebf847812ef9d66c"
+      }
+    },
+    {
+      "run_id": "T11-CNN-SPAT-B1",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 719.4346215999976,
+      "wall_hours": 0.19984295044444378,
+      "epochs_completed": 10,
+      "best_epoch": 2,
+      "best_validation_ap": 0.1622566292226937,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-SPAT-B1/best.pt",
+        "size_bytes": 894499,
+        "sha256": "1f06911ffc33d039a86e158ff40eef8c966106e13aa310ac9074bfbfa6b9baec"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-SPAT-B1/last.pt",
+        "size_bytes": 898979,
+        "sha256": "94dbcba3c07e59ebe87214fef5822557d8445589c58932e537d947da0e20261d"
+      }
+    },
+    {
+      "run_id": "T11-CNN-SPAT-B2",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 363.6194617000001,
+      "wall_hours": 0.1010054060277778,
+      "epochs_completed": 12,
+      "best_epoch": 4,
+      "best_validation_ap": 0.15612069153388786,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-SPAT-B2/best.pt",
+        "size_bytes": 895523,
+        "sha256": "7f61d80e1537f3749325cdf8edc8571956d28dea2146f2d6c1673e9b1eb8b074"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-SPAT-B2/last.pt",
+        "size_bytes": 899875,
+        "sha256": "f779d04572c6eb5da8ad02750c1b832076fb454744f4f0cdf6187fabaa2fa16e"
+      }
+    },
+    {
+      "run_id": "T11-CNN-SPAT-B3",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 332.96331420000206,
+      "wall_hours": 0.09248980950000057,
+      "epochs_completed": 11,
+      "best_epoch": 3,
+      "best_validation_ap": 0.1100500892183554,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-SPAT-B3/best.pt",
+        "size_bytes": 895011,
+        "sha256": "fbc5115135449fc7332ee3bc233f23aed407d3430a1ca69ea80f1c4788baebd6"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-SPAT-B3/last.pt",
+        "size_bytes": 899427,
+        "sha256": "d876edd65080700827381222b587426358606e50ca51e6206228bcb26bd963eb"
+      }
+    },
+    {
+      "run_id": "T11-CNN-SPAT-B4",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 656.3512617000015,
+      "wall_hours": 0.18231979491666708,
+      "epochs_completed": 9,
+      "best_epoch": 1,
+      "best_validation_ap": 0.11009227876461052,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-SPAT-B4/best.pt",
+        "size_bytes": 893667,
+        "sha256": "89c5467a37b2e90d661f3f6b505bb126c880ec6947619673df125ebd47f65493"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-SPAT-B4/last.pt",
+        "size_bytes": 898467,
+        "sha256": "6e980dc3b90a494290c86f600279dd275a1511ddc28c006a145a8eb79696054a"
+      }
+    },
+    {
+      "run_id": "T11-MLP-S",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 153.30260329999874,
+      "wall_hours": 0.04258405647222187,
+      "epochs_completed": 10,
+      "best_epoch": 2,
+      "best_validation_ap": 0.11621226372521716,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-S/best.pt",
+        "size_bytes": 41102,
+        "sha256": "2fcb30187cec43558f62d47211434f98a216cd42227a31d620a93e77bd890e51"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-S/last.pt",
+        "size_bytes": 45582,
+        "sha256": "eb9ee4b5af0cef18677684afbe1fb47986d9584c897cfdf25ee58dd2c4f5e47a"
+      }
+    },
+    {
+      "run_id": "T11-MLP-D",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 147.03771699999925,
+      "wall_hours": 0.040843810277777566,
+      "epochs_completed": 9,
+      "best_epoch": 1,
+      "best_validation_ap": 0.1145984339865506,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-D/best.pt",
+        "size_bytes": 321270,
+        "sha256": "137714c6a99e60f782a2fcc852c85cdd7565da0d0bc425823daa48e2bd7eb16b"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-D/last.pt",
+        "size_bytes": 326134,
+        "sha256": "63bd759a65085f5497a3f549975392e8a79d3f31e5cf083cd24a9515623789cd"
+      }
+    },
+    {
+      "run_id": "T11-CNN-S",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 1491.8045704999968,
+      "wall_hours": 0.4143901584722213,
+      "epochs_completed": 11,
+      "best_epoch": 3,
+      "best_validation_ap": 0.13479441872171743,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-S/best.pt",
+        "size_bytes": 544227,
+        "sha256": "f78afae931034190366d8b091d524ba654c99b3a91ba5b7656d5f2c88e0528e0"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-S/last.pt",
+        "size_bytes": 548707,
+        "sha256": "a3944861a087ee51dbb5e78225d41e05bdd87a239fcf6890bcdefe2a814ec984"
+      }
+    },
+    {
+      "run_id": "T11-CNN-M-CENTER",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 1555.3870423000044,
+      "wall_hours": 0.43205195619444564,
+      "epochs_completed": 11,
+      "best_epoch": 3,
+      "best_validation_ap": 0.11550170437092772,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-M-CENTER/best.pt",
+        "size_bytes": 895011,
+        "sha256": "aff770af63719e649869d546d5ecbd949fbe9cd1c67ae6c2956cd3f6a3b3a520"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-M-CENTER/last.pt",
+        "size_bytes": 899491,
+        "sha256": "db58592a2632544fafe7d3fde991aa88673333cef1c334a35e603fc61dbc1479"
+      }
+    },
+    {
+      "run_id": "T11-CNN-M-NOMASK",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 1379.281139000006,
+      "wall_hours": 0.3831336497222239,
+      "epochs_completed": 11,
+      "best_epoch": 3,
+      "best_validation_ap": 0.13113552847523108,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-M-NOMASK/best.pt",
+        "size_bytes": 870819,
+        "sha256": "0ac01756e7d27c07acb0cd367fddfe37336913ab22af4d3d147944bf97d335c9"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-M-NOMASK/last.pt",
+        "size_bytes": 875299,
+        "sha256": "0fec9d152af632d2d1ea7219e177306eef2e1cc15666f2c7e068758abc9a0bf2"
+      }
+    },
+    {
+      "run_id": "T11-MLP-M-LR3E4",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 176.4933827000059,
+      "wall_hours": 0.04902593963889053,
+      "epochs_completed": 11,
+      "best_epoch": 3,
+      "best_validation_ap": 0.11437957593675847,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-M-LR3E4/best.pt",
+        "size_bytes": 122254,
+        "sha256": "f611d73241a1d2abc642c9e9eeb0ed1eb0e6bdf448beff2a33d9f15c7a4da65c"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-M-LR3E4/last.pt",
+        "size_bytes": 126734,
+        "sha256": "e44fc00a7f06784163029a4226e8e2deda498aaf09e1c6a584d8804b536dd9ad"
+      }
+    },
+    {
+      "run_id": "T11-MLP-M-LR3E3",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 135.28069349999714,
+      "wall_hours": 0.03757797041666587,
+      "epochs_completed": 9,
+      "best_epoch": 1,
+      "best_validation_ap": 0.115541020032452,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-M-LR3E3/best.pt",
+        "size_bytes": 120846,
+        "sha256": "314fdfaa1b9409485383dfaab0f33ebce2303fe7007b82b3c90fec1f617c6d25"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-M-LR3E3/last.pt",
+        "size_bytes": 125710,
+        "sha256": "3a03e44dd922259df5824c9b71ffc8eb472a2a6b2a800f0abdaa4c45e7553e78"
+      }
+    },
+    {
+      "run_id": "T11-CNN-M-LR3E4",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 1354.0449838999994,
+      "wall_hours": 0.3761236066388887,
+      "epochs_completed": 10,
+      "best_epoch": 2,
+      "best_validation_ap": 0.12802089269092665,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-M-LR3E4/best.pt",
+        "size_bytes": 894563,
+        "sha256": "250794f58d42c37184664c5e5f5c7c8497c3f9b3525fd6f709d52ceacddcb626"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-M-LR3E4/last.pt",
+        "size_bytes": 898979,
+        "sha256": "000adcbd0c46e604a4c6a413e0fa8da05f3ffb72d24d1863dddfc0a06d04396b"
+      }
+    },
+    {
+      "run_id": "T11-CNN-M-LR3E3",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 2267.725112399996,
+      "wall_hours": 0.6299236423333322,
+      "epochs_completed": 17,
+      "best_epoch": 9,
+      "best_validation_ap": 0.13678215132067428,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-M-LR3E3/best.pt",
+        "size_bytes": 898019,
+        "sha256": "6c4bb3514b518116f22fe7bb89f8bbfdb19ac7a0adc75e33a2cc35a43e4737bf"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-M-LR3E3/last.pt",
+        "size_bytes": 902499,
+        "sha256": "a34e5a63bbec831416493e3b94641c563e45febb497368b1fc827674029f3c26"
+      }
+    },
+    {
+      "run_id": "T11-MLP-STAB-S43",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 147.16672739999922,
+      "wall_hours": 0.04087964649999978,
+      "epochs_completed": 10,
+      "best_epoch": 2,
+      "best_validation_ap": 0.11581909456503821,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-STAB-S43/best.pt",
+        "size_bytes": 121742,
+        "sha256": "d1b7c53f49ecaa2226347c6e5dcd4a730bf0be1fc39c6045a4c6fa6f702759be"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-STAB-S43/last.pt",
+        "size_bytes": 126222,
+        "sha256": "7f9c9ab73a6719faaaf11b4a88b70defeb1961fb1420af083e4c79d0fa9cef98"
+      }
+    },
+    {
+      "run_id": "T11-MLP-STAB-S44",
+      "family": "MLP",
+      "status": "early_stopped",
+      "wall_seconds": 146.50534409999818,
+      "wall_hours": 0.04069592891666616,
+      "epochs_completed": 10,
+      "best_epoch": 2,
+      "best_validation_ap": 0.11532987455518191,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-STAB-S44/best.pt",
+        "size_bytes": 121742,
+        "sha256": "82f95da4501dc25c05b0bade869e44f70264fe80012a584f1550b6481a07a114"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-MLP-STAB-S44/last.pt",
+        "size_bytes": 126222,
+        "sha256": "6c7acc89c49d00afa3f91d96b672dd22a72d33dc61a853e556cca8d82c308a53"
+      }
+    },
+    {
+      "run_id": "T11-CNN-STAB-S43",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 1463.137989499999,
+      "wall_hours": 0.4064272193055553,
+      "epochs_completed": 11,
+      "best_epoch": 3,
+      "best_validation_ap": 0.1297137819621133,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-STAB-S43/best.pt",
+        "size_bytes": 895011,
+        "sha256": "b7bc544b0d85899ae7f86d8f36cb611c7202d69b3d1b68081504a15509d81709"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-STAB-S43/last.pt",
+        "size_bytes": 899491,
+        "sha256": "fea056afef20902eed6465fa0a553a8226a9315a10d7ae8e0a953eb0587d9a1b"
+      }
+    },
+    {
+      "run_id": "T11-CNN-STAB-S44",
+      "family": "CNN",
+      "status": "early_stopped",
+      "wall_seconds": 1851.1584998000035,
+      "wall_hours": 0.5142106943888899,
+      "epochs_completed": 14,
+      "best_epoch": 6,
+      "best_validation_ap": 0.12725680708941678,
+      "checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-STAB-S44/best.pt",
+        "size_bytes": 896547,
+        "sha256": "4e9ec0b73ef0b2a0e0173a690a3f9bbdc5915df3c9073b0ca5f973612d90b679"
+      },
+      "last_checkpoint": {
+        "path": "reports/task_13i_training_matrix/runs/T11-CNN-STAB-S44/last.pt",
+        "size_bytes": 900963,
+        "sha256": "496a1516789991c2ae6527930bdd8242e44b75ddabedac5f04d3b36baf0e0b94"
+      }
+    }
+  ],
+  "note": "Per-run wall time includes resumed segments; peak resource fields are in each result.json."
+}

@@ -1,0 +1,2 @@
+target_index,target_cell_id,cell_id,storage_row,storage_col,latitude,longitude,eligible_mask,labels_all,exclusion_reason
+66,T13C08,G13C08,13,8,-0.6500000000,-80.3499984741,False,-1,not_in_geographic_target_mask
