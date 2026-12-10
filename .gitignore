@@ -4,7 +4,7 @@ venv/
 env/
 ENV/
 
-# Python caches, bytecode & test/notebook caches
+# Python caches and bytecode
 **/__pycache__/
 __pycache__/
 *.py[cod]
@@ -12,9 +12,8 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-.ipynb_checkpoints/
 
-# Secrets, local credentials & private keys (never commit)
+# Secrets and local credentials (never commit)
 .env
 .env.*
 !.env.example
@@ -24,78 +23,14 @@ __pycache__/
 *.key
 secrets.*
 
-# All local datasets (raw, interim, processed, external, sealed test & spatial holdout)
+# Local datasets and staging runs
 data/
 data_etl_run/
 
-# Model checkpoints & weights
-*.pt
-*.pth
-*.ckpt
-
-# Execution logs & packaged evidence archives
+# Execution logs and packaged archives
 *.log
 *.zip
 
-# Default-deny policy for reports/: ignore all loose files and unlisted subdirectories,
-# allowing traversal only into the 7 curated public subdirectories below
-# (global *.pt, *.log, *.zip, and __pycache__ rules above still apply inside them)
-/reports/*
-!/reports/task_07_visualizations/
-!/reports/task_10e/
-!/reports/task_12_eda/
-!/reports/task_13i_training_matrix/
-!/reports/task_13j_audit/
-!/reports/task_13j_baselines/
-!/reports/task_13j_comparison/
-!/reports/task_13j_calibration/
-/reports/task_13j_calibration/*.npz
-!/reports/task_13j_pretest_freeze/
-
-# Internal housekeeping, local-only reference audits & intermediate pilots
-reports/cleanup_audit/
-reports/esed_reference_inspection/
-reports/task_13g_cnn_m_pilot/
-reports/task_13h_mlp_m_pilot/
-
-# Early feasibility/preflight reports containing local username
-reports/satellite_data_feasibility.md
-reports/task_04_single_date_dap4_validation.md
-
-# Early/intermediate internal audits and packaging scripts
-reports/task_03_1/
-reports/task_07_geographic_masks_validation.md
-reports/task_08a_historical_acquisition_preflight.md
-reports/task_08b2_precipitation_cnt_semantic_audit.md
-reports/task_09_timeseries_consolidation.md
-reports/task_10a_threshold_analysis.md
-reports/task_10b/
-reports/task_10b_1_audit/
-!/reports/task_10c/
-/reports/task_10c/*
-!/reports/task_10c/scripts/
-/reports/task_10c/scripts/*
-!/reports/task_10c/scripts/patch_extractor.py
-
-!/reports/task_10d/
-/reports/task_10d/*
-!/reports/task_10d/scripts/
-/reports/task_10d/scripts/*
-!/reports/task_10d/scripts/scaling.py
-!/reports/task_10d/scripts/spatial_dataset.py
-reports/task_10f/
-reports/task_11_audit_report.md
-reports/task_11_compute_budget.md
-reports/task_11_experimental_design.md
-reports/task_11_package.py
-reports/task_13_benchmark/
-
-# Accidental zero-byte root files
-/0
-/0`
-/`
-/q95_all`
-
-# OS & editor artifacts
+# OS and editor artifacts
 .DS_Store
 Thumbs.db
