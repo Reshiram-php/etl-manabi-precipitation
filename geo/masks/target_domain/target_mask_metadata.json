@@ -1,0 +1,516 @@
+{
+  "task": "Task 05 — Construction and Validation of Manabí Polygon Target Mask",
+  "generated_utc": "2026-12-02T15:55:32.664718+00:00",
+  "verdict": "PASS — 158-CELL TARGET MASK VALIDATED",
+  "scope": {
+    "artifact": "polygon_target_mask",
+    "description": "Geographic target-domain artifact only; not a land mask, not eligible_target_mask and not a training dataset.",
+    "target_count": 158,
+    "grid_shape": [
+      29,
+      21
+    ]
+  },
+  "source_boundary": {
+    "path": "data\\raw\\manabi_boundary.geojson",
+    "absolute_path": "D:\\manabi-flood-prediction\\data\\raw\\manabi_boundary.geojson",
+    "source": "CONALI via SNGRE ArcGIS (OT_PROV_CON_CZ)",
+    "source_metadata_path": "reports\\manabi_boundary_summary.json",
+    "source_request_url": "https://sgrportal.gestionderiesgos.gob.ec/server/rest/services/Hosted/OT_PROV_CON_CZ/FeatureServer/0/query?where=dpa_despro%3D%27MANAB%C3%8D%27&outFields=dpa_provin%2Cdpa_despro%2Cdpa_anio&returnGeometry=true&outSR=4326&f=geojson",
+    "feature_count": 1,
+    "feature_index": 0,
+    "feature_id_property": null,
+    "feature_identifier": {
+      "dpa_provin": "13",
+      "dpa_anio": "2026",
+      "dpa_despro": "MANABÍ"
+    },
+    "properties": {
+      "dpa_anio": "2026",
+      "dpa_provin": "13",
+      "dpa_despro": "MANABÍ"
+    },
+    "geometry_type": "Polygon",
+    "ring_count": 1,
+    "hole_count": 0,
+    "vertex_count": 148598,
+    "bbox_wgs84": [
+      -80.91259192091321,
+      -1.9474042820244863,
+      -79.40500991704243,
+      0.38180639197199706
+    ],
+    "source_crs": "EPSG:4326",
+    "crs_basis": "OGC GeoJSON RFC 7946 default WGS84; source request outSR=4326; stored source summary says EPSG:4326",
+    "crs_member_in_geojson": null,
+    "file_sha256": "d9e170c38ef7f19d2b85143fb0082fd730bc2e8bf1393ac44f40f19813c22e02",
+    "validity": {
+      "geos_version": "3.13.0-CAPI-1.19.0",
+      "geos_valid": true,
+      "geos_valid_reason": "Valid Geometry",
+      "geos_empty": false,
+      "geos_area_square_degrees": 1.5865920955429642,
+      "geos_area_status": 1,
+      "geos_coordinate_count": 148598,
+      "ring_closed": true,
+      "finite_coordinates": true,
+      "zero_length_segments": 0,
+      "signed_area_square_degrees": 1.586592095540766,
+      "exterior_orientation": "counter-clockwise",
+      "repair_or_simplification_applied": false
+    }
+  },
+  "target_coordinates": {
+    "source_path": "data\\task_04_dap4_validation\\2025-09-30\\coordinates_original_dap4.npz",
+    "source_sha256": "28aa9b3da57919fd42cc13db64873c9ca62ab7444826c391ee36f022ec49e7aa",
+    "task_04_report": "reports\\task_04_single_date_dap4_validation.md",
+    "coordinate_crs": "EPSG:4326",
+    "lat_dtype_source": "float64",
+    "lon_dtype_source": "float32",
+    "storage_lat_dtype": "float64",
+    "storage_lon_dtype": "float64",
+    "dap4_lat_index_range": [
+      878,
+      906
+    ],
+    "dap4_lon_index_range": [
+      988,
+      1008
+    ],
+    "lat_shape": [
+      29
+    ],
+    "lon_shape": [
+      21
+    ],
+    "lat_orientation": "descending",
+    "lon_orientation": "ascending",
+    "lat_first": 0.6500000000000086,
+    "lat_last": -2.149999999999989,
+    "lon_first": -81.1500015258789,
+    "lon_last": -79.1500015258789,
+    "lat_values": [
+      0.6500000000000086,
+      0.55,
+      0.4500000000000057,
+      0.35000000000001136,
+      0.25000000000000283,
+      0.15000000000000852,
+      0.05,
+      -0.04999999999999431,
+      -0.14999999999998864,
+      -0.24999999999999717,
+      -0.3499999999999915,
+      -0.45,
+      -0.5499999999999943,
+      -0.6499999999999886,
+      -0.7499999999999971,
+      -0.8499999999999914,
+      -0.95,
+      -1.0499999999999943,
+      -1.1499999999999886,
+      -1.2499999999999971,
+      -1.3499999999999914,
+      -1.45,
+      -1.5499999999999943,
+      -1.6499999999999886,
+      -1.7499999999999971,
+      -1.8499999999999914,
+      -1.95,
+      -2.0499999999999945,
+      -2.149999999999989
+    ],
+    "lon_values": [
+      -81.1500015258789,
+      -81.05000305175781,
+      -80.94999694824219,
+      -80.8499984741211,
+      -80.75,
+      -80.6500015258789,
+      -80.55000305175781,
+      -80.44999694824219,
+      -80.3499984741211,
+      -80.25,
+      -80.1500015258789,
+      -80.05000305175781,
+      -79.94999694824219,
+      -79.8499984741211,
+      -79.75,
+      -79.6500015258789,
+      -79.55000305175781,
+      -79.44999694824219,
+      -79.3499984741211,
+      -79.25,
+      -79.1500015258789
+    ]
+  },
+  "rasterization": {
+    "rule": "cell-centre point-in-polygon",
+    "boundary_policy": "inclusive boundary via GEOSPreparedCovers",
+    "all_touched": false,
+    "engine": "GEOS C API via ctypes",
+    "geos_version": "3.13.0-CAPI-1.19.0",
+    "geos_dll": "D:\\Temp\\opencode\\venv311\\Lib\\site-packages\\rasterio.libs\\geos_c-1d7a44a8853c530cf8a4ee657a8a54c2.dll",
+    "rasterio_cross_check": {
+      "rasterio_version": "1.4.4",
+      "all_touched": false,
+      "true_cells": 158,
+      "false_cells": 451,
+      "difference_cells": 0,
+      "matches_primary": true
+    }
+  },
+  "grid": {
+    "shape": [
+      29,
+      21
+    ],
+    "total_centres": 609,
+    "latitude_centres": [
+      0.6500000000000086,
+      0.55,
+      0.4500000000000057,
+      0.35000000000001136,
+      0.25000000000000283,
+      0.15000000000000852,
+      0.05,
+      -0.04999999999999431,
+      -0.14999999999998864,
+      -0.24999999999999717,
+      -0.3499999999999915,
+      -0.45,
+      -0.5499999999999943,
+      -0.6499999999999886,
+      -0.7499999999999971,
+      -0.8499999999999914,
+      -0.95,
+      -1.0499999999999943,
+      -1.1499999999999886,
+      -1.2499999999999971,
+      -1.3499999999999914,
+      -1.45,
+      -1.5499999999999943,
+      -1.6499999999999886,
+      -1.7499999999999971,
+      -1.8499999999999914,
+      -1.95,
+      -2.0499999999999945,
+      -2.149999999999989
+    ],
+    "longitude_centres": [
+      -81.1500015258789,
+      -81.05000305175781,
+      -80.94999694824219,
+      -80.8499984741211,
+      -80.75,
+      -80.6500015258789,
+      -80.55000305175781,
+      -80.44999694824219,
+      -80.3499984741211,
+      -80.25,
+      -80.1500015258789,
+      -80.05000305175781,
+      -79.94999694824219,
+      -79.8499984741211,
+      -79.75,
+      -79.6500015258789,
+      -79.55000305175781,
+      -79.44999694824219,
+      -79.3499984741211,
+      -79.25,
+      -79.1500015258789
+    ],
+    "dap4_lat_indices": [
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886,
+      887,
+      888,
+      889,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906
+    ],
+    "dap4_lon_indices": [
+      988,
+      989,
+      990,
+      991,
+      992,
+      993,
+      994,
+      995,
+      996,
+      997,
+      998,
+      999,
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008
+    ],
+    "dx_degrees": 0.09999847412109375,
+    "dy_degrees": 0.10000000000000853,
+    "transform_from_origin": {
+      "west": -81.20000076293945,
+      "north": 0.7000000000000128,
+      "dx": 0.09999847412109375,
+      "dy": 0.10000000000000853
+    }
+  },
+  "mask_counts": {
+    "true": 158,
+    "false": 451,
+    "total": 609
+  },
+  "boundary_coincident_centers": {
+    "count": 0,
+    "cells": []
+  },
+  "target_inventory": {
+    "path": "data\\processed\\target_domain\\target_cell_inventory.csv",
+    "row_count": 158,
+    "columns": [
+      "target_index",
+      "cell_id",
+      "storage_row",
+      "storage_col",
+      "dap4_lat_index",
+      "dap4_lon_index",
+      "latitude",
+      "longitude",
+      "boundary_coincident"
+    ],
+    "stable_cell_id_rule": "T{storage_row:02d}C{storage_col:02d}",
+    "first_cell": "T03C14",
+    "last_cell": "T25C07"
+  },
+  "old_sample_comparison": {
+    "path": "data\\processed\\imerg_manabi_sample.npz",
+    "shape": [
+      25,
+      17
+    ],
+    "target_count": 158,
+    "sha256_before": "5c1edcc8886533473e1a1b0a4575f8de4de4bb887235d23ef6eaa8031c0b0081",
+    "sha256_after": "5c1edcc8886533473e1a1b0a4575f8de4de4bb887235d23ef6eaa8031c0b0081",
+    "unchanged": true,
+    "comparison_method": "exact geographic coordinate mapping within 1e-9 degrees; not row/column position alone",
+    "old_crop_within_new_crop": true,
+    "matched_target_centers": 158,
+    "differing_target_centers": 0,
+    "missing_target_centers": 0,
+    "new_targets_outside_old_sample": 0,
+    "mismatches": []
+  },
+  "software_versions": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.4.6",
+    "rasterio": "1.4.4",
+    "geos_c_api": "3.13.0-CAPI-1.19.0",
+    "shapely": "not installed",
+    "geopandas": "not installed",
+    "fiona": "not installed",
+    "pyproj": "not installed",
+    "pyogrio": "not installed",
+    "osgeo": "not installed"
+  },
+  "validation_assertions": [
+    {
+      "name": "mask_shape",
+      "expected": [
+        29,
+        21
+      ],
+      "observed": [
+        29,
+        21
+      ],
+      "passed": true
+    },
+    {
+      "name": "mask_dtype_boolean",
+      "expected": "bool",
+      "observed": "bool",
+      "passed": true
+    },
+    {
+      "name": "true_cells",
+      "expected": 158,
+      "observed": 158,
+      "passed": true
+    },
+    {
+      "name": "false_cells",
+      "expected": 451,
+      "observed": 451,
+      "passed": true
+    },
+    {
+      "name": "latitude_descending",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "name": "longitude_ascending",
+      "expected": true,
+      "observed": true,
+      "passed": true
+    },
+    {
+      "name": "all_609_centres_once",
+      "expected": 609,
+      "observed": 609,
+      "passed": true
+    },
+    {
+      "name": "all_targets_covered",
+      "expected": 158,
+      "observed": 158,
+      "passed": true
+    },
+    {
+      "name": "all_non_targets_uncovered",
+      "expected": 451,
+      "observed": 451,
+      "passed": true
+    },
+    {
+      "name": "boundary_coincident_recorded",
+      "expected": "count and positions",
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "name": "target_coordinates_consistent",
+      "expected": "all target cells have inventory coordinates and covers=True",
+      "observed": "158 inventory rows",
+      "passed": true
+    },
+    {
+      "name": "geos_geometry_valid",
+      "expected": true,
+      "observed": "Valid Geometry",
+      "passed": true
+    },
+    {
+      "name": "rasterio_cross_check",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "name": "old_sample_exact_coordinate_match",
+      "expected": 158,
+      "observed": 158,
+      "passed": true
+    }
+  ],
+  "artifacts": {
+    "polygon_target_mask.npz": {
+      "path": "data\\processed\\target_domain\\polygon_target_mask.npz",
+      "sha256": "596629f77548f6df7cb5dae3b0cf57e93836f624569b38503e850e4ad879b039",
+      "arrays": {
+        "polygon_target_mask": {
+          "shape": [
+            29,
+            21
+          ],
+          "dtype": "bool"
+        },
+        "lat": {
+          "shape": [
+            29
+          ],
+          "dtype": "float64"
+        },
+        "lon": {
+          "shape": [
+            21
+          ],
+          "dtype": "float64"
+        },
+        "dap4_lat_index": {
+          "shape": [
+            29
+          ],
+          "dtype": "int32"
+        },
+        "dap4_lon_index": {
+          "shape": [
+            21
+          ],
+          "dtype": "int32"
+        },
+        "target_count": {
+          "shape": [],
+          "dtype": "int16",
+          "value": 158
+        }
+      }
+    },
+    "target_cell_inventory.csv": {
+      "path": "data\\processed\\target_domain\\target_cell_inventory.csv",
+      "sha256": "63c059c2e6ab95610773ba103945df189bcd65bcb544f1986a060e082325b81d",
+      "row_count": 158
+    },
+    "target_mask_metadata.json": {
+      "path": "data\\processed\\target_domain\\target_mask_metadata.json",
+      "sha256_note": "The JSON cannot include its own final hash; the SHA-256 is reported in reports/task_05_target_mask_validation.md after writing."
+    }
+  },
+  "source_inputs_sha256": {
+    "data/raw/manabi_boundary.geojson": "d9e170c38ef7f19d2b85143fb0082fd730bc2e8bf1393ac44f40f19813c22e02",
+    "reports/manabi_boundary_summary.json": "1052f34d2d757d91d0e6faaf428b535adad0821c1afb7b0d1da6a7419f2cc3d3",
+    "data/task_04_dap4_validation/2025-09-30/coordinates_original_dap4.npz": "28aa9b3da57919fd42cc13db64873c9ca62ab7444826c391ee36f022ec49e7aa",
+    "reports/task_04_single_date_dap4_validation.md": "145cf3c15dec6f39485c1cf63a5d8bca00813426356938accc6ff6bb15f0071d",
+    "data/processed/imerg_manabi_sample.npz": "5c1edcc8886533473e1a1b0a4575f8de4de4bb887235d23ef6eaa8031c0b0081"
+  },
+  "unperformed_actions": [
+    "land_mask generation",
+    "eligible_target_mask generation",
+    "additional IMERG downloads",
+    "100-date smoke test",
+    "GSHHG download",
+    "WorldCover download",
+    "IGM download",
+    "precipitation label generation",
+    "patch or training-dataset generation",
+    "scaler fitting or threshold calculation",
+    "model training",
+    "API or Docker artifact creation",
+    "official boundary modification",
+    "29 x 21 grid change",
+    "target-universe change",
+    "overwrite of data/processed/imerg_manabi_sample.npz",
+    "overwrite of existing reports or audit artifacts",
+    "new dependency installation"
+  ]
+}

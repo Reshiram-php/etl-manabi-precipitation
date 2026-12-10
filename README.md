@@ -69,7 +69,39 @@ Following the audited screening gates (Task 13J.3B–13J.3C), three provisional 
 
 ---
 
-## 4. Repository Structure & Navigating the Notebook
+## 4. Reproducible ETL Pipeline
+
+The downstream ETL is versioned under `src/` and can be run without touching the original `data/` tree. Step `01` reuses the Task 06 smoke-test evidence (`data/task_06_smoke_test/` and `task_06_evidence.zip`) as a validated acquisition cache:
+
+```text
+src/01_acquire.py       # CMR manifest + Earthdata DAP4 acquisition
+src/02_consolidate.py   # audit/correct yearly arrays + consolidated series
+src/03_thresholds.py    # frozen q95 thresholds and eligibility
+src/04_labels.py        # binary extreme-precipitation labels
+src/05_windows.py       # 7-day histories, sample index, raw MLP inputs
+src/06_split_scale.py   # train-only scaling, final split files, class weights
+run_etl.py              # orchestrator
+```
+
+```bash
+python -m pip install -r requirements.txt
+python run_etl.py --steps 1 --acquire-args -- --limit 5   # pilot acquisition
+python run_etl.py --steps 2,3,4,5,6                       # rebuild downstream artifacts
+```
+
+Path roots can be overridden with `MANABI_DATA_ROOT`, `MANABI_GEO_ROOT`, `MANABI_METADATA_ROOT`, and `MANABI_REPORT_ROOT` (see `.env.example`). A local staging run is:
+
+```bash
+# Reuse existing corrected arrays in the staging copy, then rebuild downstream artifacts.
+python run_etl.py --steps 2 --data-root data_etl_run/data --skip-audit --skip-correction
+python run_etl.py --steps 3,4,5,6 --data-root data_etl_run/data
+```
+
+The versioned lightweight inputs are under `geo/` and `metadata/`; `data_etl_run/` is ignored by Git. Final split/scaler hashes were verified bit-identical to the original pipeline.
+
+---
+
+## 5. Repository Structure & Navigating the Notebook
 
 This repository reflects the audited project layout (keeping original report directories intact to preserve SHA-256 audit manifests):
 
@@ -101,7 +133,7 @@ Start with [`notebook.ipynb`](notebook.ipynb). It contains 12 ordered sections (
 
 ---
 
-## 5. Environment & Reproducibility
+## 6. Environment & Reproducibility
 
 - **Python version:** `3.11.15` (see `.python-version`).
 - **Environment constraints (honest disclosure):** `pyproject.toml` and `uv.lock` currently pin `torch==2.5.1+cu121` and `environments = ["sys_platform == 'win32'"]`, matching the Windows + CUDA 12.1 workstation used for the 23 Task 13I training runs (`4.4905 h` total measured wall time). Linux/macOS or CPU-only users who wish to re-run training will need to install a platform-compatible PyTorch build manually.
@@ -109,7 +141,7 @@ Start with [`notebook.ipynb`](notebook.ipynb). It contains 12 ordered sections (
 
 ---
 
-## 6. Data Access, Attribution & Citations
+## 7. Data Access, Attribution & Citations
 
 **Downloaded datasets are not included in this repository** (`data/` is excluded via `.gitignore`) and must be obtained separately from their original providers:
 
@@ -124,7 +156,7 @@ Refer to `docs/dataset_design.md` and `docs/data_pipeline.md` for full data-engi
 
 ---
 
-## 7. Known Limitations & Planned Future Work
+## 8. Known Limitations & Planned Future Work
 
 - **Uncalibrated neural probabilities:** Raw neural sigmoid outputs show substantially poorer Brier score and unweighted log loss than `T11-BLN-CLIM`. Positive class weighting (`pos_weight ≈ 19.0`) and train-to-validation prevalence shift (`5.00% → 3.73%`) may contribute, but causal attribution has not been isolated. Post-hoc calibration on validation is required before any probabilistic interpretation.
 - **Pending verification for conditional P2 candidate:** `T11-MLP-S` requires multi-seed (`43/44`) and Spatial Protocol C (`B1`–`B4`) validation before any promotion beyond conditional status.
@@ -133,6 +165,6 @@ Refer to `docs/dataset_design.md` and `docs/data_pipeline.md` for full data-engi
 
 ---
 
-## 8. License
+## 9. License
 
 The project's source code and notebook are released under the **MIT License** (see [`LICENSE`](LICENSE)). The MIT License applies **only to this project's code** and does not replace or modify the terms, attribution requirements, or conditions of external datasets (NASA GPM IMERG, Natural Earth, CONALI/SNGRE).

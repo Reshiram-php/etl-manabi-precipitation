@@ -17,6 +17,7 @@ __pycache__/
 # Secrets, local credentials & private keys (never commit)
 .env
 .env.*
+!.env.example
 .netrc
 *credentials*
 *.pem
@@ -25,6 +26,7 @@ secrets.*
 
 # All local datasets (raw, interim, processed, external, sealed test & spatial holdout)
 data/
+data_etl_run/
 
 # Model checkpoints & weights
 *.pt

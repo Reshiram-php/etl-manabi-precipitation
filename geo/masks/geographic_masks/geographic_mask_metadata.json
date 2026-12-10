@@ -1,0 +1,1023 @@
+{
+  "task": "Task 07 - Definitive Geographic Masks for the Manabi IMERG Crop",
+  "generated_utc": "2026-12-03T00:10:40.382555+00:00",
+  "verdict": "PASS - DEFINITIVE GEOGRAPHIC MASKS VALIDATED",
+  "scope": {
+    "land_mask": "Definitive 29 x 21 Boolean land mask from Natural Earth 10m Land v5.1.1.",
+    "geographic_target_mask": "polygon_target_mask AND land_mask; does not change the 158-cell target record.",
+    "sensitivity": "Separate minor-islands, equal-area fraction, and any-intersection masks. Any-intersection is context only.",
+    "not_created": [
+      "eligible_target_mask",
+      "context_mask",
+      "precipitation labels",
+      "patches",
+      "model inputs"
+    ]
+  },
+  "source_validation": {
+    "ne_10m_land": {
+      "version": "5.1.1",
+      "archive": {
+        "name": "ne_10m_land.zip",
+        "bytes": 3269070,
+        "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc"
+      },
+      "extracted_files": [
+        {
+          "name": "ne_10m_land.cpg",
+          "bytes": 5,
+          "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+        },
+        {
+          "name": "ne_10m_land.dbf",
+          "bytes": 350,
+          "sha256": "e422520372e65c6fb8220888580e5331d04699bcd71c27e53ad42e241a531cbd"
+        },
+        {
+          "name": "ne_10m_land.prj",
+          "bytes": 145,
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+        },
+        {
+          "name": "ne_10m_land.README.html",
+          "bytes": 37096,
+          "sha256": "f22176c0b44403fd7b7381a404562007a595c477ca72d23d9b7ed3949e948b12"
+        },
+        {
+          "name": "ne_10m_land.shp",
+          "bytes": 7166824,
+          "sha256": "4cad3a49bc75c1a4c2f3d7efae04f2f8e63151c96764b2658effabf524331fa6"
+        },
+        {
+          "name": "ne_10m_land.shx",
+          "bytes": 188,
+          "sha256": "f3b02a190c3020eeafd0f48de982619826b57ecd853cbc68e4fc049652891a04"
+        },
+        {
+          "name": "ne_10m_land.VERSION.txt",
+          "bytes": 7,
+          "sha256": "548358969090d629b41888f5fe664ac31b7203dfd849f7c1ef820ac055b62191"
+        }
+      ],
+      "version_file_text": "5.1.1",
+      "final_url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_land.zip",
+      "licence": "Public domain; credit optional. See https://www.naturalearthdata.com/about/terms-of-use/",
+      "scale_meaning": "10m is nominal cartographic scale 1:10,000,000, not 10-metre resolution"
+    },
+    "ne_10m_minor_islands": {
+      "version": "4.1.0",
+      "archive": {
+        "name": "ne_10m_minor_islands.zip",
+        "bytes": 314932,
+        "sha256": "47c0b3ce26df7b4dbabdbb251023918cb2f5c83462a426288f1f253da7284db2"
+      },
+      "extracted_files": [
+        {
+          "name": "ne_10m_minor_islands.cpg",
+          "bytes": 5,
+          "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+        },
+        {
+          "name": "ne_10m_minor_islands.dbf",
+          "bytes": 137085,
+          "sha256": "f3ecdcdffe964cfbb855c107c0ea39fff38072ad2d5362a06544145a386bc81b"
+        },
+        {
+          "name": "ne_10m_minor_islands.prj",
+          "bytes": 147,
+          "sha256": "3259f0e55290a82b1350646f604e8a7ee1e2136c0320a40fad838ab40819fff8"
+        },
+        {
+          "name": "ne_10m_minor_islands.README.html",
+          "bytes": 24176,
+          "sha256": "afb419225d9f70f24901103d8431622d94127cfb9f35b32e724de9ff13c5cb27"
+        },
+        {
+          "name": "ne_10m_minor_islands.shp",
+          "bytes": 724812,
+          "sha256": "efc446b18c3496c88ccec8cfe937f1af3f3f8c2dd1b63d9722a153b0744f0b48"
+        },
+        {
+          "name": "ne_10m_minor_islands.shx",
+          "bytes": 22460,
+          "sha256": "6bbc71e9fce78dca5e7b811155a488358250ab72bf66dd0deb9a697e1f572c59"
+        },
+        {
+          "name": "ne_10m_minor_islands.VERSION.txt",
+          "bytes": 7,
+          "sha256": "0874a8fe36effb87780f431845b5a7d85be657f2bd998ce8eeace717860d3b78"
+        }
+      ],
+      "version_file_text": "4.1.0",
+      "final_url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_minor_islands.zip",
+      "licence": "Public domain; credit optional. See https://www.naturalearthdata.com/about/terms-of-use/",
+      "scale_meaning": "10m is nominal cartographic scale 1:10,000,000, not 10-metre resolution"
+    }
+  },
+  "crs": {
+    "vector_source": "OGC:CRS84 / EPSG:4326 longitude-latitude",
+    "equal_area_projection": "+proj=aea +lat_0=-0.75 +lon_0=-80.15 +lat_1=-1.5 +lat_2=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+    "equal_area_method": "Albers equal-area conic; projected ring vertices; 20-segment densified cell edges; GEOS area intersection."
+  },
+  "coordinates": {
+    "path": "data/task_04_dap4_validation/2025-09-30/coordinates_original_dap4.npz",
+    "sha256": "28aa9b3da57919fd42cc13db64873c9ca62ab7444826c391ee36f022ec49e7aa",
+    "lat_dtype_source": "float64",
+    "lon_dtype_source": "float32",
+    "storage_lat_dtype": "float64",
+    "storage_lon_dtype": "float64",
+    "dap4_lat_index_range": [
+      878,
+      906
+    ],
+    "dap4_lon_index_range": [
+      988,
+      1008
+    ],
+    "lat_orientation": "descending",
+    "lon_orientation": "ascending",
+    "lat_values": [
+      0.6500000000000086,
+      0.55,
+      0.4500000000000057,
+      0.35000000000001136,
+      0.25000000000000283,
+      0.15000000000000852,
+      0.05,
+      -0.04999999999999431,
+      -0.14999999999998864,
+      -0.24999999999999717,
+      -0.3499999999999915,
+      -0.45,
+      -0.5499999999999943,
+      -0.6499999999999886,
+      -0.7499999999999971,
+      -0.8499999999999914,
+      -0.95,
+      -1.0499999999999943,
+      -1.1499999999999886,
+      -1.2499999999999971,
+      -1.3499999999999914,
+      -1.45,
+      -1.5499999999999943,
+      -1.6499999999999886,
+      -1.7499999999999971,
+      -1.8499999999999914,
+      -1.95,
+      -2.0499999999999945,
+      -2.149999999999989
+    ],
+    "lon_values": [
+      -81.1500015258789,
+      -81.05000305175781,
+      -80.94999694824219,
+      -80.8499984741211,
+      -80.75,
+      -80.6500015258789,
+      -80.55000305175781,
+      -80.44999694824219,
+      -80.3499984741211,
+      -80.25,
+      -80.1500015258789,
+      -80.05000305175781,
+      -79.94999694824219,
+      -79.8499984741211,
+      -79.75,
+      -79.6500015258789,
+      -79.55000305175781,
+      -79.44999694824219,
+      -79.3499984741211,
+      -79.25,
+      -79.1500015258789
+    ]
+  },
+  "grid": {
+    "shape": [
+      29,
+      21
+    ],
+    "total_cells": 609,
+    "latitude_centres": [
+      0.6500000000000086,
+      0.55,
+      0.4500000000000057,
+      0.35000000000001136,
+      0.25000000000000283,
+      0.15000000000000852,
+      0.05,
+      -0.04999999999999431,
+      -0.14999999999998864,
+      -0.24999999999999717,
+      -0.3499999999999915,
+      -0.45,
+      -0.5499999999999943,
+      -0.6499999999999886,
+      -0.7499999999999971,
+      -0.8499999999999914,
+      -0.95,
+      -1.0499999999999943,
+      -1.1499999999999886,
+      -1.2499999999999971,
+      -1.3499999999999914,
+      -1.45,
+      -1.5499999999999943,
+      -1.6499999999999886,
+      -1.7499999999999971,
+      -1.8499999999999914,
+      -1.95,
+      -2.0499999999999945,
+      -2.149999999999989
+    ],
+    "longitude_centres": [
+      -81.1500015258789,
+      -81.05000305175781,
+      -80.94999694824219,
+      -80.8499984741211,
+      -80.75,
+      -80.6500015258789,
+      -80.55000305175781,
+      -80.44999694824219,
+      -80.3499984741211,
+      -80.25,
+      -80.1500015258789,
+      -80.05000305175781,
+      -79.94999694824219,
+      -79.8499984741211,
+      -79.75,
+      -79.6500015258789,
+      -79.55000305175781,
+      -79.44999694824219,
+      -79.3499984741211,
+      -79.25,
+      -79.1500015258789
+    ],
+    "dap4_lat_indices": [
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886,
+      887,
+      888,
+      889,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906
+    ],
+    "dap4_lon_indices": [
+      988,
+      989,
+      990,
+      991,
+      992,
+      993,
+      994,
+      995,
+      996,
+      997,
+      998,
+      999,
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008
+    ],
+    "dx_degrees": 0.09999847412109375,
+    "dy_degrees": 0.10000000000000853,
+    "cell_bounds_wgs84": [
+      -81.20000076293945,
+      -2.199999999999993,
+      -79.10000228881836,
+      0.7000000000000128
+    ],
+    "transform_from_origin": {
+      "west": -81.20000076293945,
+      "north": 0.7000000000000128,
+      "dx": 0.09999847412109375,
+      "dy": 0.10000000000000853
+    }
+  },
+  "rasterization": {
+    "primary_rule": "cell-centre point-in-polygon with inclusive covers",
+    "primary_engine": "GEOS C API GEOSPreparedCovers via ctypes",
+    "boundary_policy": "inclusive; boundary-coincident centres logged",
+    "all_touched": false,
+    "geos_version": "3.13.0-CAPI-1.19.0",
+    "geos_dll": "D:\\Temp\\opencode\\venv311\\Lib\\site-packages\\rasterio.libs\\geos_c-1d7a44a8853c530cf8a4ee657a8a54c2.dll",
+    "geometry": {
+      "land_wgs84": {
+        "valid": true,
+        "reason": "Valid Geometry",
+        "coordinates": 66476
+      },
+      "combined_wgs84": {
+        "valid": true,
+        "reason": "Valid Geometry",
+        "coordinates": 66476
+      },
+      "land_boundary_wgs84": {
+        "valid": true,
+        "reason": "Valid Geometry",
+        "coordinates": 66476
+      },
+      "land_equal_area": {
+        "valid": true,
+        "reason": "Valid Geometry",
+        "coordinates": 66476
+      },
+      "combined_equal_area": {
+        "valid": true,
+        "reason": "Valid Geometry",
+        "coordinates": 66476
+      }
+    },
+    "candidate_rings": {
+      "land": {
+        "candidate_rings": 1,
+        "outer_rings": 1,
+        "hole_rings": 0,
+        "polygons": 1
+      },
+      "minor_islands": {
+        "candidate_rings": 0,
+        "outer_rings": 0,
+        "hole_rings": 0,
+        "polygons": 0
+      }
+    },
+    "rasterio_cross_check": {
+      "rasterio_version": "1.4.4",
+      "primary_difference_cells": 0,
+      "combined_difference_cells": 0,
+      "matches": true
+    }
+  },
+  "mask_counts": {
+    "land_mask_primary": 400,
+    "ocean_mask_primary": 209,
+    "land_mask_with_minor": 400,
+    "minor_only_cells": 0,
+    "fraction_ge_0_5": 403,
+    "fraction_ge_0_5_with_minor": 403,
+    "any_intersection_context": 431
+  },
+  "target_counts": {
+    "polygon_target_count": 158,
+    "geographic_target_count": 157,
+    "target_land_primary": 157,
+    "target_ocean_primary": 1,
+    "target_land_with_minor": 157,
+    "target_land_fraction_ge_0_5": 158,
+    "target_land_any_intersection": 158,
+    "target_conflict_count": 1
+  },
+  "boundary_coincident_centers": {
+    "count": 0,
+    "cells": []
+  },
+  "conflict_cell": {
+    "cell_id": "G13C08",
+    "target_cell_id": "T13C08",
+    "target_index": 66,
+    "storage_row": 13,
+    "storage_col": 8,
+    "dap4_lat_index": 893,
+    "dap4_lon_index": 996,
+    "latitude": -0.6499999999999886,
+    "longitude": -80.3499984741211,
+    "old_sample_row": 11,
+    "old_sample_col": 6,
+    "polygon_target_mask": true,
+    "land_mask_primary": false,
+    "land_mask_with_minor": false,
+    "minor_only": false,
+    "land_fraction_equal_area": 0.7814025198367527,
+    "land_fraction_with_minor": 0.7814025198367527,
+    "land_fraction_subpixel_100": 0.7805998379927732,
+    "fraction_ge_0_5": true,
+    "any_intersection": true,
+    "boundary_coincident": false,
+    "centre_distance_to_land_m": 1235.7477639957508,
+    "target_retained": true,
+    "resolution": "Recorded as a target-land conflict; the 158-cell polygon target record is unchanged."
+  },
+  "sensitivity_confusion_vs_primary": {
+    "land_primary": {
+      "both_true": 400,
+      "a_true_b_false": 0,
+      "a_false_b_true": 0,
+      "both_false": 209
+    },
+    "land_with_minor": {
+      "both_true": 400,
+      "a_true_b_false": 0,
+      "a_false_b_true": 0,
+      "both_false": 209
+    },
+    "fraction_ge_0_5": {
+      "both_true": 400,
+      "a_true_b_false": 0,
+      "a_false_b_true": 3,
+      "both_false": 206
+    },
+    "fraction_ge_0_5_with_minor": {
+      "both_true": 400,
+      "a_true_b_false": 0,
+      "a_false_b_true": 3,
+      "both_false": 206
+    },
+    "any_intersection": {
+      "both_true": 400,
+      "a_true_b_false": 0,
+      "a_false_b_true": 31,
+      "both_false": 178
+    }
+  },
+  "sensitivity_target_confusion_vs_primary": {
+    "land_primary": {
+      "both_true": 157,
+      "a_true_b_false": 0,
+      "a_false_b_true": 0,
+      "both_false": 1
+    },
+    "land_with_minor": {
+      "both_true": 157,
+      "a_true_b_false": 0,
+      "a_false_b_true": 0,
+      "both_false": 1
+    },
+    "fraction_ge_0_5": {
+      "both_true": 157,
+      "a_true_b_false": 0,
+      "a_false_b_true": 1,
+      "both_false": 0
+    },
+    "fraction_ge_0_5_with_minor": {
+      "both_true": 157,
+      "a_true_b_false": 0,
+      "a_false_b_true": 1,
+      "both_false": 0
+    },
+    "any_intersection": {
+      "both_true": 157,
+      "a_true_b_false": 0,
+      "a_false_b_true": 1,
+      "both_false": 0
+    }
+  },
+  "sensitivity_changes": {
+    "minor_islands": {
+      "added_count": 0,
+      "removed_count": 0,
+      "added": [],
+      "removed": []
+    },
+    "fraction_ge_0_5": {
+      "added_count": 3,
+      "removed_count": 0,
+      "added": [
+        {
+          "cell_id": "G10C07",
+          "storage_row": 10,
+          "storage_col": 7,
+          "dap4_lat_index": 896,
+          "dap4_lon_index": 995,
+          "latitude": -0.3499999999999915,
+          "longitude": -80.44999694824219
+        },
+        {
+          "cell_id": "G13C08",
+          "storage_row": 13,
+          "storage_col": 8,
+          "dap4_lat_index": 893,
+          "dap4_lon_index": 996,
+          "latitude": -0.6499999999999886,
+          "longitude": -80.3499984741211
+        },
+        {
+          "cell_id": "G20C04",
+          "storage_row": 20,
+          "storage_col": 4,
+          "dap4_lat_index": 886,
+          "dap4_lon_index": 992,
+          "latitude": -1.3499999999999914,
+          "longitude": -80.75
+        }
+      ],
+      "removed": []
+    },
+    "any_intersection": {
+      "added_count": 31,
+      "removed_count": 0,
+      "added": [
+        {
+          "cell_id": "G00C10",
+          "storage_row": 0,
+          "storage_col": 10,
+          "dap4_lat_index": 906,
+          "dap4_lon_index": 998,
+          "latitude": 0.6500000000000086,
+          "longitude": -80.1500015258789
+        },
+        {
+          "cell_id": "G01C11",
+          "storage_row": 1,
+          "storage_col": 11,
+          "dap4_lat_index": 905,
+          "dap4_lon_index": 999,
+          "latitude": 0.55,
+          "longitude": -80.05000305175781
+        },
+        {
+          "cell_id": "G02C11",
+          "storage_row": 2,
+          "storage_col": 11,
+          "dap4_lat_index": 904,
+          "dap4_lon_index": 999,
+          "latitude": 0.4500000000000057,
+          "longitude": -80.05000305175781
+        },
+        {
+          "cell_id": "G03C11",
+          "storage_row": 3,
+          "storage_col": 11,
+          "dap4_lat_index": 903,
+          "dap4_lon_index": 999,
+          "latitude": 0.35000000000001136,
+          "longitude": -80.05000305175781
+        },
+        {
+          "cell_id": "G04C11",
+          "storage_row": 4,
+          "storage_col": 11,
+          "dap4_lat_index": 902,
+          "dap4_lon_index": 999,
+          "latitude": 0.25000000000000283,
+          "longitude": -80.05000305175781
+        },
+        {
+          "cell_id": "G05C11",
+          "storage_row": 5,
+          "storage_col": 11,
+          "dap4_lat_index": 901,
+          "dap4_lon_index": 999,
+          "latitude": 0.15000000000000852,
+          "longitude": -80.05000305175781
+        },
+        {
+          "cell_id": "G06C10",
+          "storage_row": 6,
+          "storage_col": 10,
+          "dap4_lat_index": 900,
+          "dap4_lon_index": 998,
+          "latitude": 0.05,
+          "longitude": -80.1500015258789
+        },
+        {
+          "cell_id": "G08C08",
+          "storage_row": 8,
+          "storage_col": 8,
+          "dap4_lat_index": 898,
+          "dap4_lon_index": 996,
+          "latitude": -0.14999999999998864,
+          "longitude": -80.3499984741211
+        },
+        {
+          "cell_id": "G08C09",
+          "storage_row": 8,
+          "storage_col": 9,
+          "dap4_lat_index": 898,
+          "dap4_lon_index": 997,
+          "latitude": -0.14999999999998864,
+          "longitude": -80.25
+        },
+        {
+          "cell_id": "G09C07",
+          "storage_row": 9,
+          "storage_col": 7,
+          "dap4_lat_index": 897,
+          "dap4_lon_index": 995,
+          "latitude": -0.24999999999999717,
+          "longitude": -80.44999694824219
+        },
+        {
+          "cell_id": "G10C07",
+          "storage_row": 10,
+          "storage_col": 7,
+          "dap4_lat_index": 896,
+          "dap4_lon_index": 995,
+          "latitude": -0.3499999999999915,
+          "longitude": -80.44999694824219
+        },
+        {
+          "cell_id": "G12C07",
+          "storage_row": 12,
+          "storage_col": 7,
+          "dap4_lat_index": 894,
+          "dap4_lon_index": 995,
+          "latitude": -0.5499999999999943,
+          "longitude": -80.44999694824219
+        },
+        {
+          "cell_id": "G13C06",
+          "storage_row": 13,
+          "storage_col": 6,
+          "dap4_lat_index": 893,
+          "dap4_lon_index": 994,
+          "latitude": -0.6499999999999886,
+          "longitude": -80.55000305175781
+        },
+        {
+          "cell_id": "G13C08",
+          "storage_row": 13,
+          "storage_col": 8,
+          "dap4_lat_index": 893,
+          "dap4_lon_index": 996,
+          "latitude": -0.6499999999999886,
+          "longitude": -80.3499984741211
+        },
+        {
+          "cell_id": "G14C06",
+          "storage_row": 14,
+          "storage_col": 6,
+          "dap4_lat_index": 892,
+          "dap4_lon_index": 994,
+          "latitude": -0.7499999999999971,
+          "longitude": -80.55000305175781
+        },
+        {
+          "cell_id": "G15C06",
+          "storage_row": 15,
+          "storage_col": 6,
+          "dap4_lat_index": 891,
+          "dap4_lon_index": 994,
+          "latitude": -0.8499999999999914,
+          "longitude": -80.55000305175781
+        },
+        {
+          "cell_id": "G16C03",
+          "storage_row": 16,
+          "storage_col": 3,
+          "dap4_lat_index": 890,
+          "dap4_lon_index": 991,
+          "latitude": -0.95,
+          "longitude": -80.8499984741211
+        },
+        {
+          "cell_id": "G17C02",
+          "storage_row": 17,
+          "storage_col": 2,
+          "dap4_lat_index": 889,
+          "dap4_lon_index": 990,
+          "latitude": -1.0499999999999943,
+          "longitude": -80.94999694824219
+        },
+        {
+          "cell_id": "G18C02",
+          "storage_row": 18,
+          "storage_col": 2,
+          "dap4_lat_index": 888,
+          "dap4_lon_index": 990,
+          "latitude": -1.1499999999999886,
+          "longitude": -80.94999694824219
+        },
+        {
+          "cell_id": "G19C03",
+          "storage_row": 19,
+          "storage_col": 3,
+          "dap4_lat_index": 887,
+          "dap4_lon_index": 991,
+          "latitude": -1.2499999999999971,
+          "longitude": -80.8499984741211
+        },
+        {
+          "cell_id": "G20C04",
+          "storage_row": 20,
+          "storage_col": 4,
+          "dap4_lat_index": 886,
+          "dap4_lon_index": 992,
+          "latitude": -1.3499999999999914,
+          "longitude": -80.75
+        },
+        {
+          "cell_id": "G21C03",
+          "storage_row": 21,
+          "storage_col": 3,
+          "dap4_lat_index": 885,
+          "dap4_lon_index": 991,
+          "latitude": -1.45,
+          "longitude": -80.8499984741211
+        },
+        {
+          "cell_id": "G22C03",
+          "storage_row": 22,
+          "storage_col": 3,
+          "dap4_lat_index": 884,
+          "dap4_lon_index": 991,
+          "latitude": -1.5499999999999943,
+          "longitude": -80.8499984741211
+        },
+        {
+          "cell_id": "G23C03",
+          "storage_row": 23,
+          "storage_col": 3,
+          "dap4_lat_index": 883,
+          "dap4_lon_index": 991,
+          "latitude": -1.6499999999999886,
+          "longitude": -80.8499984741211
+        },
+        {
+          "cell_id": "G24C03",
+          "storage_row": 24,
+          "storage_col": 3,
+          "dap4_lat_index": 882,
+          "dap4_lon_index": 991,
+          "latitude": -1.7499999999999971,
+          "longitude": -80.8499984741211
+        },
+        {
+          "cell_id": "G25C04",
+          "storage_row": 25,
+          "storage_col": 4,
+          "dap4_lat_index": 881,
+          "dap4_lon_index": 992,
+          "latitude": -1.8499999999999914,
+          "longitude": -80.75
+        },
+        {
+          "cell_id": "G26C04",
+          "storage_row": 26,
+          "storage_col": 4,
+          "dap4_lat_index": 880,
+          "dap4_lon_index": 992,
+          "latitude": -1.95,
+          "longitude": -80.75
+        },
+        {
+          "cell_id": "G27C04",
+          "storage_row": 27,
+          "storage_col": 4,
+          "dap4_lat_index": 879,
+          "dap4_lon_index": 992,
+          "latitude": -2.0499999999999945,
+          "longitude": -80.75
+        },
+        {
+          "cell_id": "G28C01",
+          "storage_row": 28,
+          "storage_col": 1,
+          "dap4_lat_index": 878,
+          "dap4_lon_index": 989,
+          "latitude": -2.149999999999989,
+          "longitude": -81.05000305175781
+        },
+        {
+          "cell_id": "G28C02",
+          "storage_row": 28,
+          "storage_col": 2,
+          "dap4_lat_index": 878,
+          "dap4_lon_index": 990,
+          "latitude": -2.149999999999989,
+          "longitude": -80.94999694824219
+        },
+        {
+          "cell_id": "G28C03",
+          "storage_row": 28,
+          "storage_col": 3,
+          "dap4_lat_index": 878,
+          "dap4_lon_index": 991,
+          "latitude": -2.149999999999989,
+          "longitude": -80.8499984741211
+        }
+      ],
+      "removed": []
+    }
+  },
+  "fraction_validation": {
+    "method": "GEOS intersection of equal-area-projected land and densified cell polygons; ratio of intersection area to cell area.",
+    "threshold": 0.5,
+    "subpixel_cross_check": {
+      "resolution": "100 x 100 subpixels per cell",
+      "weighting": "cosine-latitude subpixel weights",
+      "threshold_difference_cells": 0,
+      "maximum_absolute_fraction_difference": 0.0010233071059326804,
+      "note": "The 100 x 100 subpixel result is an independent approximate check, not the production fraction."
+    },
+    "cell_area_m2_min": 123004495.07704897,
+    "cell_area_m2_max": 123088781.75986794,
+    "fraction_primary_min": 0.0,
+    "fraction_primary_max": 1.0
+  },
+  "validation_assertions": [
+    {
+      "assertion": "Land mask shape is (29, 21)",
+      "status": "PASS",
+      "observed": [
+        29,
+        21
+      ]
+    },
+    {
+      "assertion": "Land mask dtype is Boolean",
+      "status": "PASS",
+      "observed": "bool"
+    },
+    {
+      "assertion": "Land mask is neither all true nor all false",
+      "status": "PASS",
+      "observed": 400
+    },
+    {
+      "assertion": "All 609 centres evaluated exactly once",
+      "status": "PASS",
+      "observed": 609
+    },
+    {
+      "assertion": "Polygon target count remains 158",
+      "status": "PASS",
+      "observed": 158
+    },
+    {
+      "assertion": "Geographic target mask equals polygon target AND primary land",
+      "status": "PASS",
+      "observed": 157
+    },
+    {
+      "assertion": "Exactly one target-land conflict",
+      "status": "PASS",
+      "observed": 1
+    },
+    {
+      "assertion": "Conflict cell is row 13, column 8",
+      "status": "PASS",
+      "observed": true
+    },
+    {
+      "assertion": "Conflict cell is retained as a polygon target",
+      "status": "PASS",
+      "observed": true
+    },
+    {
+      "assertion": "Rasterio centre cross-check matches GEOS covers",
+      "status": "PASS",
+      "observed": 0
+    },
+    {
+      "assertion": "Rasterio combined-centre cross-check matches GEOS covers",
+      "status": "PASS",
+      "observed": 0
+    },
+    {
+      "assertion": "Any-intersection is a context-only superset of primary land",
+      "status": "PASS",
+      "observed": 431
+    },
+    {
+      "assertion": "Any-intersection contains the fraction sensitivity",
+      "status": "PASS",
+      "observed": 28
+    },
+    {
+      "assertion": "Fraction sensitivity is exactly equal-area fraction >= 0.5",
+      "status": "PASS",
+      "observed": 403
+    },
+    {
+      "assertion": "Combined equal-area fraction is at least the primary fraction",
+      "status": "PASS",
+      "observed": 0.0
+    },
+    {
+      "assertion": "Conflict cell satisfies the equal-area 0.5 sensitivity",
+      "status": "PASS",
+      "observed": 0.7814025198367527
+    },
+    {
+      "assertion": "Equal-area cell areas are finite and positive",
+      "status": "PASS",
+      "observed": [
+        123004495.07704897,
+        123088781.75986794
+      ]
+    },
+    {
+      "assertion": "All tracked prior artifacts unchanged",
+      "status": "PASS",
+      "observed": 15
+    }
+  ],
+  "prior_artifacts": {
+    "expected_hashes_verified": true,
+    "tracked_count": 15,
+    "unchanged": true,
+    "paths": [
+      "data/processed/target_domain/polygon_target_mask.npz",
+      "data/processed/target_domain/target_cell_inventory.csv",
+      "data/processed/target_domain/target_mask_metadata.json",
+      "data/task_04_dap4_validation/2025-09-30/coordinates_original_dap4.npz",
+      "reports/task_04_single_date_dap4_validation.md",
+      "reports/task_05_target_mask_validation.md",
+      "data/processed/imerg_manabi_sample.npz",
+      "reports/task_03_land_mask_review.md",
+      "reports/task_03_1_natural_earth_validation.md",
+      "reports/task_06_100_date_smoke_test.md",
+      "data/raw/manabi_boundary.geojson",
+      "reports/manabi_boundary_summary.json",
+      "data/external/natural_earth/source_manifest.json",
+      "data/external/natural_earth/geometry_audit.json",
+      "data/external/natural_earth/spatial_audit.json"
+    ],
+    "hashes": {
+      "data/processed/target_domain/polygon_target_mask.npz": "596629f77548f6df7cb5dae3b0cf57e93836f624569b38503e850e4ad879b039",
+      "data/processed/target_domain/target_cell_inventory.csv": "63c059c2e6ab95610773ba103945df189bcd65bcb544f1986a060e082325b81d",
+      "data/processed/target_domain/target_mask_metadata.json": "cf0c4b06816b06851edb653a84db47985f8e34e82f242a9371b6fb1e5dc75410",
+      "data/task_04_dap4_validation/2025-09-30/coordinates_original_dap4.npz": "28aa9b3da57919fd42cc13db64873c9ca62ab7444826c391ee36f022ec49e7aa",
+      "reports/task_04_single_date_dap4_validation.md": "145cf3c15dec6f39485c1cf63a5d8bca00813426356938accc6ff6bb15f0071d",
+      "reports/task_05_target_mask_validation.md": "82d81cb0a1bb7aeafa802893a06afe02b05e52823cbdecac8ea45a73a2f7d865",
+      "data/processed/imerg_manabi_sample.npz": "5c1edcc8886533473e1a1b0a4575f8de4de4bb887235d23ef6eaa8031c0b0081",
+      "reports/task_03_land_mask_review.md": "1c0477ce9af24a110b009079ae1c8c26b9aedc959118b81ff4362aae9b98e7a0",
+      "reports/task_03_1_natural_earth_validation.md": "bd057c1b4ebdeb09e9c005b134662c5dbac6c1722d75d5dc45db53c775ebbe6b",
+      "reports/task_06_100_date_smoke_test.md": "2fd97fac2bd940c29707ec1cd4e95d72bdf929a1320ccb7e01a5508678a4539a",
+      "data/raw/manabi_boundary.geojson": "d9e170c38ef7f19d2b85143fb0082fd730bc2e8bf1393ac44f40f19813c22e02",
+      "reports/manabi_boundary_summary.json": "1052f34d2d757d91d0e6faaf428b535adad0821c1afb7b0d1da6a7419f2cc3d3",
+      "data/external/natural_earth/source_manifest.json": "cd2d37500f39a32f2ccbf8682f66b6a6a2b328ae0c7aee6893b3b005c27228eb",
+      "data/external/natural_earth/geometry_audit.json": "1bf8bd86285f85140adcab31e110becd4779ac2875321477172e3f84990c5b4c",
+      "data/external/natural_earth/spatial_audit.json": "6fe2b3bcc4d93654ea37a5e00ef682e3ed514c1bcd1bf7f42c200148a2cb9453"
+    }
+  },
+  "artifacts": {
+    "land_mask": {
+      "path": "data/processed/geographic_masks/land_mask.npz",
+      "sha256": "9a651e9817aa16425dfbaefde007fd8120972dbcedde308ce453ba1f213d1899"
+    },
+    "geographic_target_mask": {
+      "path": "data/processed/geographic_masks/geographic_target_mask.npz",
+      "sha256": "e3effb88bed57e0d6f215b824db289cb9556f8a625ffa27f0e876f60e0b7329c"
+    },
+    "land_mask_sensitivity": {
+      "path": "data/processed/geographic_masks/land_mask_sensitivity.npz",
+      "sha256": "a23123118013174c6e3ff4f619895d4894f24b882742a990502c5ae2cf29f3f7"
+    },
+    "land_cell_inventory": {
+      "path": "data/processed/geographic_masks/land_cell_inventory.csv",
+      "sha256": "8476260d6e824350e7e7bc14198a308d2ddb2dac6add995125c56648f455b358",
+      "rows": 609
+    },
+    "geographic_conflicts": {
+      "path": "data/processed/geographic_masks/geographic_conflicts.csv",
+      "sha256": "bef561b70802c3773498335791a2e467ffb91f23d82f6426c713cc4dfc18f492",
+      "rows": 1
+    }
+  },
+  "visualizations": [
+    "reports/task_07_visualizations/01_primary_land_mask.svg",
+    "reports/task_07_visualizations/02_target_land_mask.svg",
+    "reports/task_07_visualizations/03_sensitivity_comparison.svg",
+    "reports/task_07_visualizations/04_conflict_cell_zoom.svg",
+    "reports/task_07_visualizations/05_land_fraction.svg"
+  ],
+  "software_versions": {
+    "python": "3.11.15",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.4.6",
+    "rasterio": "1.4.4",
+    "geos_c_api": "3.13.0-CAPI-1.19.0",
+    "shapely": "not installed",
+    "geopandas": "not installed",
+    "fiona": "not installed",
+    "pyproj": "not installed",
+    "pyogrio": "not installed",
+    "osgeo": "not installed"
+  },
+  "unperformed_actions": [
+    "No new Natural Earth or other geographic source downloaded.",
+    "No IMERG or CHIRPS data downloaded.",
+    "No eligible_target_mask or context_mask created.",
+    "No labels, patches, scaler, thresholds, model, API or Docker artifact created.",
+    "No prior boundary, coordinate, target-mask, sample, report or source file modified.",
+    "No geometry repair, simplification or coordinate shift applied."
+  ]
+}
